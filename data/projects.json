@@ -1,13 +1,811 @@
 {
-  "fetchedAt": "2026-12-21T05:09:50.089Z",
+  "fetchedAt": "2026-12-22T06:27:10.580Z",
   "source": "https://rakkoma.com/project/list",
   "items": [
+    {
+      "id": 24055,
+      "title": "【登録者1,800人超・直近1年間の総再生時間約1,700時間】非属人型AI異世界探索YouTubeチャンネル｜生成画像・プロンプト集付き",
+      "url": "https://rakkoma.com/project/detail/24055",
+      "publishedAt": "2026-12-22",
+      "price": 60000,
+      "monthlySales": 0,
+      "monthlyProfit": -9774,
+      "pv": null,
+      "followers": 1800,
+      "kind": "account",
+      "category": "YouTube",
+      "tags": [
+        "本人確認",
+        "カード決済対応"
+      ],
+      "summary": "生成AIで架空の世界を探索する没入型映像を配信するYouTubeチャンネル。長尺動画を中心に、世界観の設計から画像・動画生成、編集、投稿まで個人で運営しています。現在は未収益化で、生成AIツールの利用料は月額約1万円。既存の世界観を活かしたシリーズ化に加え、疑似旅行・ASMR・環境映像への展開や、多言語字幕による海外視聴者へのアプローチも考えられます。",
+      "saleReason": "別事業に注力するため",
+      "firstSeenAt": "2026-12-22",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-22",
+          "price": 60000
+        }
+      ]
+    },
+    {
+      "id": 24054,
+      "title": "【節約習慣RPG】夜の誘惑を我慢して勇者を育てる夜遊び・衝動買い対策のiOSアプリ｜サーバー費0円",
+      "url": "https://rakkoma.com/project/detail/24054",
+      "publishedAt": "2026-12-22",
+      "price": 98000,
+      "monthlySales": null,
+      "monthlyProfit": null,
+      "pv": null,
+      "followers": null,
+      "kind": "other",
+      "category": "アプリ",
+      "tags": [
+        "購入後のサポートあり",
+        "本人確認",
+        "カード決済対応"
+      ],
+      "summary": "夜遊びや衝動買いを控える習慣づくりを、ゲーム感覚で支援するiOSアプリです。勇者の見た目が10段階で変化するほか、日記や20本の豆知識、SNSへの画像共有機能を搭載。アプリ内課金はなく、AdMobの広告で収益化する仕組みです。記録は端末内に保存されます。React Native／Expoのソースコード一式、仕様書、引き継ぎ手順を譲渡し、引き渡し後2週間はビルド・引き継ぎの案内を受けられます。公開直後で集客は未実施の案件です。",
+      "saleReason": "別事業に注力するため",
+      "firstSeenAt": "2026-12-22",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-22",
+          "price": 98000
+        }
+      ]
+    },
+    {
+      "id": 24053,
+      "title": "【目覚まし時計】計算・シェイク・QR・文字入力のミッションをクリアしないと止まらないiOSアプリ｜サーバー費0円",
+      "url": "https://rakkoma.com/project/detail/24053",
+      "publishedAt": "2026-12-22",
+      "price": 98000,
+      "monthlySales": null,
+      "monthlyProfit": null,
+      "pv": null,
+      "followers": null,
+      "kind": "other",
+      "category": "アプリ",
+      "tags": [
+        "購入後のサポートあり",
+        "本人確認",
+        "カード決済対応"
+      ],
+      "summary": "ミッションクリアで停止する目覚まし時計のiOSアプリ事業です。データは端末内に保存され、広告表示以外はオフラインで動作。バナー広告と買い切り型Pro（300円）の収益モデルを採用し、Proではアラーム数の制限解除や広告非表示に対応します。アラーム作動中・ミッション中は広告や課金ボタンを表示しない設計です。公開直後で集客は未実施、収益実績はごく小さい段階です。React Native／Expoのソースコード一式、仕様書、引き継ぎ手順を譲渡し、引き渡し後2週間のビルド・引き継ぎ案内が付属します。",
+      "saleReason": "別事業に注力するため",
+      "firstSeenAt": "2026-12-22",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-22",
+          "price": 98000
+        }
+      ]
+    },
+    {
+      "id": 24052,
+      "title": "【エナジードリンク断ち】断てた日と回復メニューを記録し眠気やだるさを乗り切るiOSアプリ｜サーバー費0円",
+      "url": "https://rakkoma.com/project/detail/24052",
+      "publishedAt": "2026-12-22",
+      "price": 98000,
+      "monthlySales": null,
+      "monthlyProfit": null,
+      "pv": null,
+      "followers": null,
+      "kind": "other",
+      "category": "アプリ",
+      "tags": [
+        "購入後のサポートあり",
+        "本人確認",
+        "カード決済対応"
+      ],
+      "summary": "エナジードリンクを断つ習慣づくりを支援するiOSアプリ事業。カレンダー・メモによる振り返りや、口調を選べるコーチ機能を備えています。記録は端末内に保存し、AdMob広告で収益化する仕組みです。公開直後・集客未実施の段階で、React Native／Expoのソースコード一式、仕様書、引き継ぎ手順を譲渡。引き渡し後2週間はビルド・引き継ぎの案内があり、配信継続には買主側でApple Developer Programの契約が必要です。",
+      "saleReason": "別事業に注力するため",
+      "firstSeenAt": "2026-12-22",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-22",
+          "price": 98000
+        }
+      ]
+    },
+    {
+      "id": 24051,
+      "title": "【給与リアルタイム表示】月給・時給・年収から今日の稼ぎを毎秒カウントアップするiOSアプリ｜サーバー費0円",
+      "url": "https://rakkoma.com/project/detail/24051",
+      "publishedAt": "2026-12-22",
+      "price": 98000,
+      "monthlySales": null,
+      "monthlyProfit": null,
+      "pv": null,
+      "followers": null,
+      "kind": "other",
+      "category": "アプリ",
+      "tags": [
+        "購入後のサポートあり",
+        "本人確認",
+        "カード決済対応"
+      ],
+      "summary": "給与を可視化する生活・金融ジャンルのiOSアプリ事業。アカウント登録不要で、データは端末内に保存されます。日別カレンダーや月末の収入見込み、給料日までの日数表示、SNSへの画像シェア機能を搭載。AdMob広告による収益化の仕組みがあり、集客は未実施、ダウンロード数・広告収益はごく小さい段階です。React Native／Expoのソースコード一式、仕様書、引き継ぎ手順が譲渡対象で、引き渡し後2週間のビルド・引き継ぎ案内が付属します。",
+      "saleReason": "別事業に注力するため",
+      "firstSeenAt": "2026-12-22",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-22",
+          "price": 98000
+        }
+      ]
+    },
+    {
+      "id": 24049,
+      "title": "【即決20万円】公開99記事・通信制高校34校掲載｜不登校・進路情報サイト／AI更新OK",
+      "url": "https://rakkoma.com/project/detail/24049",
+      "publishedAt": "2026-12-22",
+      "price": 300000,
+      "monthlySales": 0,
+      "monthlyProfit": -143,
+      "pv": 422,
+      "followers": null,
+      "kind": "site",
+      "category": "Webサイト",
+      "tags": [
+        "購入後のサポートあり",
+        "SC連携",
+        "GA連携",
+        "サイト移行代行可能",
+        "本人確認",
+        "カード決済対応"
+      ],
+      "summary": "不登校や通信制高校への進学を検討する家庭向けの教育情報メディアです。学校選びやフリースクール、学費、卒業・単位に関する情報を提供しています。SEOを中心に集客し、Search Consoleでは過去3か月で2.28万回表示、平均掲載順位9.07を記録。WordPressで運営し、公式情報を確認しながら既存記事を更新しています。売上は未発生ですが、学校別ページから資料請求への導線整備が今後の施策となります。譲渡後1か月間のチャットサポート付きです。",
+      "saleReason": "別事業に注力するため",
+      "firstSeenAt": "2026-12-22",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-22",
+          "price": 300000
+        }
+      ]
+    },
+    {
+      "id": 24046,
+      "title": "【寿司記録】訪問したお店と食べた一貫を記録し56種のネタ図鑑を埋めるiOSアプリ｜サーバー費0円",
+      "url": "https://rakkoma.com/project/detail/24046",
+      "publishedAt": "2026-12-22",
+      "price": 98000,
+      "monthlySales": null,
+      "monthlyProfit": null,
+      "pv": null,
+      "followers": null,
+      "kind": "other",
+      "category": "アプリ",
+      "tags": [
+        "購入後のサポートあり",
+        "本人確認",
+        "カード決済対応"
+      ],
+      "summary": "寿司の食体験を写真やメモで残せるiOSアプリ事業。日本語・英語に対応し、記録と写真は端末内のみに保存する設計です。AdMob広告と買い切り型Pro（500円）の収益モデルを備え、Proでは広告非表示や共有用のまとめ画像作成が可能。公開直後で収益実績はごく小さい段階です。React Native／Expoのソースコード一式・仕様書・引き継ぎ手順を譲渡し、引き渡し後2週間のビルド・引き継ぎに関する案内も含まれます。",
+      "saleReason": "別事業に注力するため",
+      "firstSeenAt": "2026-12-22",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-22",
+          "price": 98000
+        }
+      ]
+    },
+    {
+      "id": 24042,
+      "title": "【占い事業一式譲渡】本格収益化2ヶ月目で月商約25万円（2026年11月実績）｜Instagram・Threads計約7,300人＋LINE公式580人",
+      "url": "https://rakkoma.com/project/detail/24042",
+      "publishedAt": "2026-12-22",
+      "price": 1850000,
+      "monthlySales": 248600,
+      "monthlyProfit": 245600,
+      "pv": null,
+      "followers": 7300,
+      "kind": "account",
+      "category": "SNS・アカウント",
+      "tags": [
+        "売上急上昇",
+        "本人確認"
+      ],
+      "summary": "Instagram・ThreadsからLINE公式へ集客し、個別鑑定を販売するAI占い事業。相談内容に応じて鑑定書を作成し、人の目で確認・修正して納品します。2026年11月の作業時間は1日約1時間で、決済手数料等を差し引いた利益率は約92％。追加鑑定が同月売上の約39％を占めています。架空の相談を使った入力例やPDF見本、納品前の確認項目も引き継がれ、検収完了まで初期設定や操作方法の説明を受けられます。",
+      "saleReason": "別事業に注力するため",
+      "firstSeenAt": "2026-12-22",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-22",
+          "price": 1850000
+        }
+      ]
+    },
+    {
+      "id": 24037,
+      "title": "【トレカ管理】コレクションを9ポケットのバインダー画面で整理し資産と損益を集計するiOSアプリ｜サーバー費0円",
+      "url": "https://rakkoma.com/project/detail/24037",
+      "publishedAt": "2026-12-22",
+      "price": 98000,
+      "monthlySales": null,
+      "monthlyProfit": null,
+      "pv": null,
+      "followers": null,
+      "kind": "other",
+      "category": "アプリ",
+      "tags": [
+        "購入後のサポートあり",
+        "本人確認",
+        "カード決済対応"
+      ],
+      "summary": "トレーディングカードの写真や保有情報を管理するiOSアプリの譲渡案件。売却手数料を含めた確定損益の記録や、高額カード9枚を並べたSNS共有用画像の作成に対応しています。データは端末内に保存し、アカウント登録は不要。無料版の広告と500円の買い切りProによる収益モデルで、Proでは登録無制限・広告非表示・CSV書き出しを提供します。React Native／Expoのソースコード、仕様書、引き継ぎ手順を譲渡し、引き渡し後2週間のビルド・引き継ぎ案内も付属します。",
+      "saleReason": "別事業に注力するため",
+      "firstSeenAt": "2026-12-22",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-22",
+          "price": 98000
+        }
+      ]
+    },
+    {
+      "id": 24033,
+      "title": "GTA6・GTA5の日本語ゲーム攻略メディア｜車・武器DB・ランクマッチ・掲示板・管理画面つき",
+      "url": "https://rakkoma.com/project/detail/24033",
+      "publishedAt": "2026-12-22",
+      "price": 300000,
+      "monthlySales": 0,
+      "monthlyProfit": -150,
+      "pv": 1650,
+      "followers": null,
+      "kind": "site",
+      "category": "Webサイト",
+      "tags": [
+        "購入後のサポートあり",
+        "SC連携",
+        "本人確認",
+        "カード決済対応"
+      ],
+      "summary": "GTAシリーズのニュースや攻略情報を扱う日本語の非公式Webメディア。公開中のブログ記事22本に加え、お金の稼ぎ方やQ&Aなどの攻略ガイドを掲載しています。メールログイン・マイページ、スパム対策・Discord通知付き掲示板を備え、サーバー費用は無料枠内で運用中（ドメイン代除く）。現在は未収益で検索流入の回復が課題です。ドメイン・ソースコード・各種データなどが譲渡対象で、可能な範囲で移行サポートも受けられます。",
+      "saleReason": "運営リソース不足",
+      "firstSeenAt": "2026-12-22",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-22",
+          "price": 300000
+        }
+      ]
+    },
+    {
+      "id": 24028,
+      "title": "【フォロワー1.4万人】地域特化Instagram、グルメ・サロンなど、最高閲覧数21.2万",
+      "url": "https://rakkoma.com/project/detail/24028",
+      "publishedAt": "2026-12-21",
+      "price": 380000,
+      "monthlySales": null,
+      "monthlyProfit": null,
+      "pv": null,
+      "followers": 14000,
+      "kind": "account",
+      "category": "SNS・アカウント",
+      "tags": [
+        "購入後のサポートあり",
+        "本人確認"
+      ],
+      "summary": "大阪府の枚方・寝屋川などの地域情報を発信するInstagramアカウント。飲食店のほか、サロンや治療院も紹介し、投稿数は599件です。グルメ投稿は基本的に2〜3万回の閲覧があり、観光スポットの紹介も閲覧数が伸びやすい傾向があります。顔出しなしで運用しており、案件依頼の実績やTikTokとの連携もあります。",
+      "saleReason": "別事業に注力するため",
+      "firstSeenAt": "2026-12-22",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-22",
+          "price": 380000
+        }
+      ]
+    },
+    {
+      "id": 24015,
+      "title": "訳あり：名作文学の要約・考察チャンネル【顔出し・声出しなし】",
+      "url": "https://rakkoma.com/project/detail/24015",
+      "publishedAt": "2026-12-21",
+      "price": 50000,
+      "monthlySales": null,
+      "monthlyProfit": null,
+      "pv": null,
+      "followers": 1989,
+      "kind": "account",
+      "category": "SNS・アカウント",
+      "tags": [
+        "本人確認",
+        "カード決済対応"
+      ],
+      "summary": "日本文学のあらすじ・時代背景・作者の生涯を解説するYouTubeチャンネル。動画45本、登録者1,989人で、直近28日間の再生回数は27.9万回、総再生時間は2.1万時間です。学生から教養として文学に触れたい社会人まで、幅広い層に視聴されています。現時点で収益はありませんが、ショート動画からの視聴誘導や書籍関連アフィリエイトの導入、海外文学・古典へのテーマ拡大など、成長施策を検討できる案件です。",
+      "saleReason": "別事業に注力するため",
+      "firstSeenAt": "2026-12-22",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-22",
+          "price": 50000
+        }
+      ]
+    },
+    {
+      "id": 24012,
+      "title": "【年間収益643万円・月平均53万円】登録者2.4万人｜40〜50代女性向けガルちゃんまとめYouTube【収益化済・顔出し声出しなし・運営者1名】",
+      "url": "https://rakkoma.com/project/detail/24012",
+      "publishedAt": "2026-12-21",
+      "price": 4500000,
+      "monthlySales": 505726,
+      "monthlyProfit": 490726,
+      "pv": null,
+      "followers": 24000,
+      "kind": "account",
+      "category": "YouTube",
+      "tags": [
+        "購入後のサポートあり",
+        "収益化審査通過",
+        "売上下落",
+        "本人確認"
+      ],
+      "summary": "買い物や暮らしに役立つ掲示板のコメントを、合成音声で紹介する女性向けYouTubeチャンネル。約250本の動画を公開し、流入の約8割がおすすめ表示です。編集には無料ソフトYMM4を使用し、生成AI活用時の制作時間は1本2〜4時間が目安。AI用の手順書・プログラムは譲渡対象外ですが、譲渡後1か月間、制作の流れやAIへの指示方法をチャットでサポートします。セール時期の企画強化やショート動画の活用、アフィリエイト導線の見直しなど、今後の施策も考えられます。",
+      "saleReason": "別事業に注力するため",
+      "firstSeenAt": "2026-12-22",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-22",
+          "price": 4500000
+        }
+      ]
+    },
+    {
+      "id": 24008,
+      "title": "【最高月間利益20万円】実績のある無在庫EC/広告データ・クリエイティブ/運営マニュアル付きDC2サイト/暮らし・生活",
+      "url": "https://rakkoma.com/project/detail/24008",
+      "publishedAt": "2026-12-22",
+      "price": 1000000,
+      "monthlySales": 225110,
+      "monthlyProfit": 49357,
+      "pv": 1465,
+      "followers": null,
+      "kind": "site",
+      "category": "EC・物販",
+      "tags": [
+        "売上上昇",
+        "本人確認"
+      ],
+      "summary": "寝具・生活雑貨を扱う、Shopify構築のD2C型ECサイトです。Meta広告を主な集客手段とし、受注から発注・発送手配までの運営フローを構築済み。仕入れルートや発注手順も引き継ぎます。現在は他事業への注力により広告配信を休止していますが、ストアでの注文受付は継続中です。季節に応じた商品追加やSNS集客、既存顧客へのリピート販売施策など、事業拡大の余地があります。",
+      "saleReason": "別事業に注力するため",
+      "firstSeenAt": "2026-12-22",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-22",
+          "price": 1000000
+        }
+      ]
+    },
+    {
+      "id": 24006,
+      "title": "【総フォロワー数7.6万人超の大学生向けInstagramメディア】29大学・計8万人／月+2万人で成長中",
+      "url": "https://rakkoma.com/project/detail/24006",
+      "publishedAt": "2026-12-21",
+      "price": 10000000,
+      "monthlySales": 75000,
+      "monthlyProfit": 74000,
+      "pv": null,
+      "followers": 76000,
+      "kind": "account",
+      "category": "SNS・アカウント",
+      "tags": [
+        "購入後のサポートあり",
+        "売上急上昇",
+        "本人確認"
+      ],
+      "summary": "大学別に学習・キャンパスライフ・就活情報を発信する、大学生向けInstagramメディア事業。AIを活用した投稿制作と学内団体とのコラボを組み合わせ、全体で1日約20本のリールを投稿しています。大学別の学生層を狙った集客に活用でき、学生向け求人・インターン紹介サービスから提携の引き合いもあります。制作フローやテンプレート等の運用ノウハウに加え、譲渡後1ヶ月の引き継ぎサポートも含まれます。",
+      "saleReason": "別事業に注力するため",
+      "firstSeenAt": "2026-12-22",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-22",
+          "price": 10000000
+        }
+      ]
+    },
+    {
+      "id": 24002,
+      "title": "訳あり：登録者8,000人超・投稿継続可｜阪神タイガースの長尺解説YouTubeチャンネル（広告収益化停止中）",
+      "url": "https://rakkoma.com/project/detail/24002",
+      "publishedAt": "2026-12-21",
+      "price": 200000,
+      "monthlySales": 116989,
+      "monthlyProfit": 0,
+      "pv": null,
+      "followers": 8300,
+      "kind": "account",
+      "category": "YouTube",
+      "tags": [
+        "売上急上昇",
+        "本人確認",
+        "カード決済対応"
+      ],
+      "summary": "阪神タイガースの試合や選手動向、補強・ドラフトを扱う長尺解説YouTubeチャンネル。成績や過去事例を調べた台本に、図解・字幕を交えて背景を解説しています。キャラクターとナレーションによる顔出し不要の運営で、制作補助にAI、編集にYMM4を使用。オフシーズンの話題も扱い、約800フォロワーのXアカウントも譲渡対象です。現在は広告収益化停止中で、再承認の可否は未確定です。素材の引き継ぎ範囲・利用条件は交渉時に明示されます。",
+      "saleReason": "運営リソース不足/チャンネル運営の引き継ぎ先を探しているため",
+      "firstSeenAt": "2026-12-22",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-22",
+          "price": 200000
+        }
+      ]
+    },
+    {
+      "id": 24001,
+      "title": "【24記事・毎日更新】採用・HRメディアの土台運営中です",
+      "url": "https://rakkoma.com/project/detail/24001",
+      "publishedAt": "2026-12-21",
+      "price": 100000,
+      "monthlySales": null,
+      "monthlyProfit": null,
+      "pv": null,
+      "followers": null,
+      "kind": "site",
+      "category": "Webサイト",
+      "tags": [
+        "購入後のサポートあり",
+        "サイト移行代行可能",
+        "本人確認",
+        "カード決済対応"
+      ],
+      "summary": "採用・HR情報を発信するWordPressメディアです。記事はすべて自社制作のオリジナルで、ドメイン、記事・画像・テーマ・プラグイン設定に加え、記事の著作権も譲渡対象です。売上・利益は現状0円で、収益化はこれからの段階です。譲渡後は1ヶ月間のサポートに対応します。なお、有料職業紹介の許可は未取得のため、紹介・キャリア相談機能は非公開が前提です。",
+      "saleReason": "運営リソース不足/別事業に注力するため",
+      "firstSeenAt": "2026-12-22",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-22",
+          "price": 100000
+        }
+      ]
+    },
+    {
+      "id": 23988,
+      "title": "【広告費ゼロで90日間103万閲覧】教育・中学受験特化型Instagram・Threadsメディア｜制作素材・運営ノウハウ付き",
+      "url": "https://rakkoma.com/project/detail/23988",
+      "publishedAt": "2026-12-21",
+      "price": 100000,
+      "monthlySales": null,
+      "monthlyProfit": null,
+      "pv": null,
+      "followers": 1684,
+      "kind": "account",
+      "category": "SNS・アカウント",
+      "tags": [
+        "購入後のサポートあり",
+        "本人確認",
+        "カード決済対応"
+      ],
+      "summary": "幼児教育から小学校・中学受験までの情報を発信するInstagram・Threadsメディアです。2媒体合計3,581人のフォロワーを持ち、Threadsでは約88％が35〜54歳で、首都圏の都市が居住地域の上位を占めます。学校比較や進学実績、学費など複数テーマで高い閲覧実績があります。これまでは自社サービスへの集客に活用しており、今後は塾や教材への送客、PR・アフィリエイトなどへの展開が考えられます。譲渡後14日間の引き継ぎサポートにも対応しています。",
+      "saleReason": "別事業に注力するため",
+      "firstSeenAt": "2026-12-22",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-22",
+          "price": 100000
+        }
+      ]
+    },
+    {
+      "id": 23909,
+      "title": "【直近12か月の月平均売上約58万円・利益率8割】人材マッチング事業｜3か月間の無償運営代行付き",
+      "url": "https://rakkoma.com/project/detail/23909",
+      "publishedAt": "2026-12-22",
+      "price": 7000000,
+      "monthlySales": 553620,
+      "monthlyProfit": 467984,
+      "pv": 1449,
+      "followers": null,
+      "kind": "site",
+      "category": "Webサイト",
+      "tags": [
+        "購入後のサポートあり",
+        "アクセス下落",
+        "売上横ばい",
+        "SC連携",
+        "GA連携",
+        "本人確認"
+      ],
+      "summary": "新聞販売店と新聞配達経験者をつなぐマッチングプラットフォーム事業です。稼働日数に応じた利用手数料を受け取る継続収益型モデルで、「臨配」関連の主要キーワードで検索上位を獲得し、広告費ゼロでSEO経由の問い合わせ・登録が発生しています。仕事管理やチャット、請求書PDF作成などのWebアプリ機能を備え、オーナー1名・月約9時間の運営実績があります。サイト一式に加え、営業候補の新聞販売店名簿2,668件や運営マニュアルも譲渡対象です。",
+      "saleReason": "別事業に注力するため",
+      "firstSeenAt": "2026-12-22",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-22",
+          "price": 7000000
+        }
+      ]
+    },
+    {
+      "id": 23557,
+      "title": "【月利441万円・登録者15万人・外注化済み】時事ネタ寸劇系YouTubeチャンネル/顔出し無し",
+      "url": "https://rakkoma.com/project/detail/23557",
+      "publishedAt": "2026-11-12",
+      "price": 40000000,
+      "monthlySales": 4093914,
+      "monthlyProfit": 3675914,
+      "pv": null,
+      "followers": 150000,
+      "kind": "account",
+      "category": "YouTube",
+      "tags": [
+        "購入後のサポートあり",
+        "収益化審査通過",
+        "売上急上昇",
+        "本人確認"
+      ],
+      "summary": "時事ネタを寸劇形式で扱うYouTubeチャンネル。直近6か月の平均月収益は約375.6万円、平均月利益は約332.3万円です。台本制作・動画編集・投稿を担うチームを引き継げ、オーナーは企画立案やサムネイル制作などを担当。週5本の通常動画と総集編1本を投稿しています。運営マニュアルと成約後2週間のサポートがあり、AI活用による制作コスト削減の余地もあります。",
+      "saleReason": "別事業に注力するため",
+      "firstSeenAt": "2026-12-22",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-22",
+          "price": 40000000
+        }
+      ]
+    },
+    {
+      "id": 23369,
+      "title": "【粗利率約70%×仕入れ不要】結婚式関連レンタルサービス/副業・一人運営可能な固定費を抑えたモデル",
+      "url": "https://rakkoma.com/project/detail/23369",
+      "publishedAt": "2026-10-21",
+      "price": 80000,
+      "monthlySales": 0,
+      "monthlyProfit": 0,
+      "pv": 111,
+      "followers": null,
+      "kind": "site",
+      "category": "Webサイト",
+      "tags": [
+        "購入後のサポートあり",
+        "オリジナル商品あり",
+        "アクセス横ばい",
+        "売上急落",
+        "SC連携",
+        "GA連携",
+        "本人確認",
+        "カード決済対応"
+      ],
+      "summary": "結婚式関連用品に特化したレンタルEC事業。商品を繰り返し活用し、送料や写真プリント代などは受注時に発生する運営モデルです。主な作業は写真のプリント・梱包・発送で、専門スキルは不要。BASEのECサイト、ドメイン、レンタル用品一式、SNSアカウントなどが譲渡対象です。SNSはほとんど運用されておらず、今後の情報発信による集客拡大の余地があります。",
+      "saleReason": null,
+      "firstSeenAt": "2026-12-22",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-22",
+          "price": 80000
+        }
+      ]
+    },
+    {
+      "id": 23269,
+      "title": "【最高収益 月17万円】属人性なし(AI作曲)の作業用BGMチャンネルと楽曲ダウンロード用サイト",
+      "url": "https://rakkoma.com/project/detail/23269",
+      "publishedAt": "2026-10-09",
+      "price": 640000,
+      "monthlySales": 20000,
+      "monthlyProfit": 13000,
+      "pv": null,
+      "followers": 9500,
+      "kind": "account",
+      "category": "SNS・アカウント",
+      "tags": [
+        "収益化審査通過",
+        "売上下落",
+        "本人確認"
+      ],
+      "summary": "AI作曲による作業用・勉強用BGMを配信するYouTubeチャンネル。穏やかでおしゃれな楽曲を中心に約700本の動画を公開し、YouTube検索や関連動画などから自然流入を獲得しています。月間約8,000PVの楽曲ダウンロードサイトも譲渡対象です。運営マニュアルの引き継ぎが可能で、必要なスキルはAIツール操作、簡単な動画編集、サムネイル作成。サイトでのBGM販売やアフィリエイト、ショート動画・YouTube Musicへの展開による収益源の拡張も検討できます。",
+      "saleReason": null,
+      "firstSeenAt": "2026-12-22",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-22",
+          "price": 640000
+        }
+      ]
+    },
+    {
+      "id": 22997,
+      "title": "推し農家を作る、全国の農家とファンをつなぐオーナー制度マッチングプラットフォーム",
+      "url": "https://rakkoma.com/project/detail/22997",
+      "publishedAt": "2026-09-14",
+      "price": 15000000,
+      "monthlySales": null,
+      "monthlyProfit": null,
+      "pv": 1500,
+      "followers": null,
+      "kind": "site",
+      "category": "Webサイト",
+      "tags": [
+        "購入後のサポートあり",
+        "本人確認"
+      ],
+      "summary": "全国の生産者と飲食店・消費者を直接つなぐ産直プラットフォーム事業。飲食店向けのB2Bサブスクリプション、全国の生産者データベース・産地ネットワーク、既存顧客やブランド、運営ノウハウを譲渡対象とします。営業網や物流網を持つ食品卸・飲食チェーン等との相性がよく、契約承継や関係先への紹介も引継ぎ支援が可能です。",
+      "saleReason": null,
+      "firstSeenAt": "2026-12-22",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-22",
+          "price": 15000000
+        }
+      ]
+    },
+    {
+      "id": 22811,
+      "title": "【女性登録者約８割】登録者4000人 Vyond人怖系まとめYoutubeチャンネル",
+      "url": "https://rakkoma.com/project/detail/22811",
+      "publishedAt": "2026-08-24",
+      "price": 200000,
+      "monthlySales": 3538,
+      "monthlyProfit": 3538,
+      "pv": null,
+      "followers": 4220,
+      "kind": "account",
+      "category": "YouTube",
+      "tags": [
+        "収益化審査通過",
+        "売上横ばい",
+        "本人確認",
+        "カード決済対応"
+      ],
+      "summary": "人が怖い系コンテンツを扱うYouTubeチャンネル。4年以上にわたり広告収益のみで運営され、過去12か月分の収益データも開示可能です。長尺動画を300本以上蓄積しており、ショート動画と組み合わせた展開が可能。視聴者の約8割を女性が占め、AI活用による制作効率化も進められています。",
+      "saleReason": null,
+      "firstSeenAt": "2026-12-22",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-22",
+          "price": 200000
+        }
+      ]
+    },
+    {
+      "id": 22804,
+      "title": "【最高月収38万円】40万再生実績あり｜ゲーム・格ゲー切り抜きYouTubeチャンネル",
+      "url": "https://rakkoma.com/project/detail/22804",
+      "publishedAt": "2026-08-24",
+      "price": 100000,
+      "monthlySales": null,
+      "monthlyProfit": null,
+      "pv": null,
+      "followers": 4100,
+      "kind": "account",
+      "category": "YouTube",
+      "tags": [
+        "購入後のサポートあり",
+        "収益化審査通過",
+        "本人確認",
+        "カード決済対応"
+      ],
+      "summary": "ゲーム配信者の切り抜きを扱うYouTubeチャンネル。現在は格闘ゲーム関連を中心に運営しており、過去にはにじさんじを中心とした幅広いゲームジャンルの投稿実績があります。トレンドや配信内容に応じて題材を検討しやすく、基本的なカット編集中心で運用可能です。収益化停止後にコンテンツ整理・再申請を経て収益化が復活した経緯があり、過去の運営状況は開示予定です。なお、ぶいすぽっ！関連の新規投稿は不可です。",
+      "saleReason": null,
+      "firstSeenAt": "2026-12-22",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-22",
+          "price": 100000
+        }
+      ]
+    },
+    {
+      "id": 22572,
+      "title": "値下げOK【運用2ヶ月で登録者15000人超え】サッカー雑学・トレンド解説YouTube・非属人｜AIテンプレ・マニュアル完備",
+      "url": "https://rakkoma.com/project/detail/22572",
+      "publishedAt": "2026-07-28",
+      "price": 250000,
+      "monthlySales": null,
+      "monthlyProfit": null,
+      "pv": null,
+      "followers": 16530,
+      "kind": "account",
+      "category": "YouTube",
+      "tags": [
+        "本人確認",
+        "カード決済対応"
+      ],
+      "summary": "海外サッカーを中心に情報発信するYouTubeチャンネル。15万回超の再生を記録した動画が9本あり、最高再生数は95万回です。海外の豊富な情報から継続的にネタを確保でき、国内ではまだ知られていない話題で差別化を図れる点が特徴です。運用開始以降のペナルティ・警告はなく、譲渡時にはリサーチから投稿までの運営ノウハウも引き継がれます。",
+      "saleReason": null,
+      "firstSeenAt": "2026-12-22",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-22",
+          "price": 250000
+        }
+      ]
+    },
+    {
+      "id": 22011,
+      "title": "訳あり：切り抜き：【ショート合計1000万回再生以上】ショート動画2-3万回再生、横動画2000-5000回再生。競輪や競馬などの公営競技まとめ動画",
+      "url": "https://rakkoma.com/project/detail/22011",
+      "publishedAt": "2026-06-01",
+      "price": 3000000,
+      "monthlySales": 173671,
+      "monthlyProfit": 173671,
+      "pv": null,
+      "followers": 4800,
+      "kind": "account",
+      "category": "SNS・アカウント",
+      "tags": [
+        "収益化審査通過",
+        "売上急上昇",
+        "本人確認"
+      ],
+      "summary": "競輪・公営競技に関する情報・エンタメを発信するYouTubeチャンネル。顔出し不要で、ナレーションやテロップ中心の運営が可能です。年間を通じて開催される競輪を題材に継続投稿しやすく、既存の動画資産も活用可能。ボートレース・競馬への展開、ライブ配信、コミュニティ運営、アフィリエイト導入など多様な成長施策を検討できます。",
+      "saleReason": null,
+      "firstSeenAt": "2026-12-22",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-22",
+          "price": 3000000
+        }
+      ]
+    },
+    {
+      "id": 18772,
+      "title": "マンガやアニメなどに関するキーワード特化型ブログ。",
+      "url": "https://rakkoma.com/project/detail/18772",
+      "publishedAt": "2025-08-04",
+      "price": 150000,
+      "monthlySales": 200,
+      "monthlyProfit": -2800,
+      "pv": 751,
+      "followers": null,
+      "kind": "site",
+      "category": "Webサイト",
+      "tags": [
+        "購入後のサポートあり",
+        "アクセス急落",
+        "SC連携",
+        "GA連携",
+        "サイト移行代行無料",
+        "本人確認",
+        "カード決済対応"
+      ],
+      "summary": "週刊連載作品の考察を定期配信する漫画系メディア事業。2024年4月開始の独自ドメインで、2026年6月時点も週1更新を継続（外注体制あり）。収益はインプレッション広告中心で、アフィリエイトは伸びしろ。記事テーマが固定で運用負荷が低い一方、作品を読める方に適します。",
+      "saleReason": null,
+      "firstSeenAt": "2026-12-22",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-22",
+          "price": 150000
+        }
+      ]
+    },
     {
       "id": 24027,
       "title": "【収益化条件クリア済み】未申請ch 都市伝説・雑学チャンネル",
       "url": "https://rakkoma.com/project/detail/24027",
       "publishedAt": "2026-12-21",
-      "price": 100000,
+      "price": 90000,
       "monthlySales": null,
       "monthlyProfit": null,
       "pv": null,
@@ -21,11 +819,1126 @@
       "summary": "都市伝説や雑学を扱い、ショート動画と通常動画を投稿するYouTubeチャンネル。ChatGPTとVrewを活用し、外注を使わず個人で動画を制作しています。既存の登録者基盤を引き継げるため、一からチャンネルを立ち上げる負担を抑えられる点が特徴です。収益化は未申請で、譲渡後に申請可能ですが、審査通過の保証はありません。",
       "saleReason": "別事業に注力するため",
       "firstSeenAt": "2026-12-21",
-      "lastSeenAt": "2026-12-21",
+      "lastSeenAt": "2026-12-22",
       "priceHistory": [
         {
           "date": "2026-12-21",
           "price": 100000
+        },
+        {
+          "date": "2026-12-22",
+          "price": 90000
+        }
+      ]
+    },
+    {
+      "id": 24016,
+      "title": "【フォロワー1.2万人】教養系のAIアニメーション動画アカウント 【非属人】",
+      "url": "https://rakkoma.com/project/detail/24016",
+      "publishedAt": "2026-12-21",
+      "price": 500000,
+      "monthlySales": null,
+      "monthlyProfit": null,
+      "pv": null,
+      "followers": 12000,
+      "kind": "account",
+      "category": "SNS・アカウント",
+      "tags": [
+        "本人確認"
+      ],
+      "summary": "お金や社会制度をテーマにしたAIアニメーション動画を投稿するInstagramアカウントです。最高再生数81.6万回の実績があり、フォロワー基盤を活かしたアフィリエイトなどへの活用が可能です。現在は未収益化で、収益化施策はこれからの段階です。同様のコンテンツを継続するには、動画制作に用いるClaude CodeなどのAI活用スキルが必要です。",
+      "saleReason": "閉鎖",
+      "firstSeenAt": "2026-12-21",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-21",
+          "price": 500000
+        }
+      ]
+    },
+    {
+      "id": 24010,
+      "title": "訳あり：【最高月収26万円】登録者2万人↑大人気ゲーム雑学アカウント",
+      "url": "https://rakkoma.com/project/detail/24010",
+      "publishedAt": "2026-12-21",
+      "price": 300000,
+      "monthlySales": 0,
+      "monthlyProfit": 0,
+      "pv": null,
+      "followers": 20000,
+      "kind": "account",
+      "category": "SNS・アカウント",
+      "tags": [
+        "売上急落",
+        "本人確認",
+        "カード決済対応"
+      ],
+      "summary": "マインクラフトの雑学・キュレーションを発信する、ショート動画中心のYouTubeチャンネルです。知名度の高いゲームを扱い、ネタを確保しやすい点が特徴。制作には無料編集ソフト「YMM4」を使用し、簡単な動画編集とゲーム操作のスキルで運営できます。初期設定と過去動画データも引き継ぎ対象です。長尺動画の投稿による収益拡大や、編集の外注化による運営効率化も検討できます。",
+      "saleReason": "運営リソース不足/別事業に注力するため",
+      "firstSeenAt": "2026-12-21",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-21",
+          "price": 300000
+        }
+      ]
+    },
+    {
+      "id": 24005,
+      "title": "【ロレックス特化メディア】月間約3,300PV・AdSense収益化済み｜独自モデル検索機能搭載｜高級腕時計専門サイト",
+      "url": "https://rakkoma.com/project/detail/24005",
+      "publishedAt": "2026-12-21",
+      "price": 100000,
+      "monthlySales": 1396,
+      "monthlyProfit": 196,
+      "pv": 4198,
+      "followers": null,
+      "kind": "site",
+      "category": "Webサイト",
+      "tags": [
+        "アクセス横ばい",
+        "売上下落",
+        "SC連携",
+        "GA連携",
+        "サイト移行代行無料",
+        "本人確認",
+        "カード決済対応"
+      ],
+      "summary": "ロレックスを中心に、購入方法やモデル比較、価格・正規店情報を扱う高級腕時計専門のWordPressメディア。運営者個人の知名度に依存せず、基本的なWordPress操作で既存コンテンツを活用した運営が可能です。買取・中古販売・修理サービスへの送客や、型番別コンテンツの拡充による収益源・集客の強化を検討できます。腕時計販売・買取事業者の集客用メディアとしても活用できる案件です。",
+      "saleReason": "運営リソース不足/別事業に注力するため",
+      "firstSeenAt": "2026-12-21",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-21",
+          "price": 100000
+        }
+      ]
+    },
+    {
+      "id": 24004,
+      "title": "【即決15万円】公開248記事｜資格・転職情報サイト／AI更新OK・マニュアル付き",
+      "url": "https://rakkoma.com/project/detail/24004",
+      "publishedAt": "2026-12-21",
+      "price": 200000,
+      "monthlySales": 0,
+      "monthlyProfit": -143,
+      "pv": 313,
+      "followers": null,
+      "kind": "site",
+      "category": "Webサイト",
+      "tags": [
+        "購入後のサポートあり",
+        "SC連携",
+        "GA連携",
+        "サイト移行代行可能",
+        "本人確認",
+        "カード決済対応"
+      ],
+      "summary": "資格取得・比較から転職への活かし方までを扱う、WordPressの情報メディアです。公式の試験案内や統計に基づく記事を掲載し、SEOを中心に集客しています。収益化はこれからの段階で、閲覧されている比較記事へのアフィリエイト導線整備や、講座・転職関連の広告導入に改善余地があります。ドメインとサイト一式が譲渡対象に含まれ、譲渡後1か月間のチャットサポートも付属します。",
+      "saleReason": "別事業に注力するため",
+      "firstSeenAt": "2026-12-21",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-21",
+          "price": 200000
+        }
+      ]
+    },
+    {
+      "id": 24003,
+      "title": "【収益好調・600記事以上・運営歴2年半】SEO上位記事多数のマウスピース矯正特化サイト",
+      "url": "https://rakkoma.com/project/detail/24003",
+      "publishedAt": "2026-12-21",
+      "price": 5500000,
+      "monthlySales": 198880,
+      "monthlyProfit": 197890,
+      "pv": 4400,
+      "followers": null,
+      "kind": "site",
+      "category": "Webサイト",
+      "tags": [
+        "購入後のサポートあり",
+        "売上上昇",
+        "サイト移行代行無料",
+        "本人確認"
+      ],
+      "summary": "地域別のランキングとクリニック別の口コミ・評判を掲載する、マウスピース矯正特化のアフィリエイトサイトです。口コミ記事は主要サービスの提携クリニックを7～8割ほど網羅。新規提携先の記事追加や既存情報の更新を中心に運営でき、AI活用や外注化にも取り組みやすい構成です。未開拓地域の記事追加、リライト、広告導線の改善など、収益拡大に向けた施策も残されています。",
+      "saleReason": "別事業に注力するため",
+      "firstSeenAt": "2026-12-21",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-21",
+          "price": 5500000
+        }
+      ]
+    },
+    {
+      "id": 24000,
+      "title": "【52記事・毎日更新】食・グルメ情報メディア運営中です",
+      "url": "https://rakkoma.com/project/detail/24000",
+      "publishedAt": "2026-12-21",
+      "price": 150000,
+      "monthlySales": null,
+      "monthlyProfit": null,
+      "pv": null,
+      "followers": null,
+      "kind": "site",
+      "category": "Webサイト",
+      "tags": [
+        "購入後のサポートあり",
+        "サイト移行代行可能",
+        "本人確認",
+        "カード決済対応"
+      ],
+      "summary": "食・グルメ分野のオリジナル記事を自社制作するWebメディア事業。ドメインに加え、WordPressの記事・画像・テーマ・プラグイン設定、自社制作記事の著作権を引き継げます。現在は未収益化で、既存コンテンツを土台に広告やアフィリエイトによる収益化に取り組める案件です。譲渡後は1ヶ月間のサポートに対応します。",
+      "saleReason": "運営リソース不足/別事業に注力するため",
+      "firstSeenAt": "2026-12-21",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-21",
+          "price": 150000
+        }
+      ]
+    },
+    {
+      "id": 23999,
+      "title": "【53記事・毎日更新】美容・スキンケア情報メディア運営中",
+      "url": "https://rakkoma.com/project/detail/23999",
+      "publishedAt": "2026-12-21",
+      "price": 200000,
+      "monthlySales": null,
+      "monthlyProfit": null,
+      "pv": null,
+      "followers": null,
+      "kind": "site",
+      "category": "Webサイト",
+      "tags": [
+        "購入後のサポートあり",
+        "サイト移行代行可能",
+        "本人確認",
+        "カード決済対応"
+      ],
+      "summary": "美容・スキンケアをテーマにしたWebメディア事業。記事はすべて自社制作のオリジナルで、記事の著作権に加え、ドメインやWordPressの記事・画像・テーマ・プラグイン設定を引き継げます。現在は未収益の段階で、既存コンテンツを土台に広告やアフィリエイトによる収益化に取り組めます。譲渡後は1ヶ月間のサポートに対応します。",
+      "saleReason": "運営リソース不足/別事業に注力するため",
+      "firstSeenAt": "2026-12-21",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-21",
+          "price": 200000
+        }
+      ]
+    },
+    {
+      "id": 23998,
+      "title": "【214記事・毎日更新】お金と暮らしのライフデザインメディア",
+      "url": "https://rakkoma.com/project/detail/23998",
+      "publishedAt": "2026-12-21",
+      "price": 200000,
+      "monthlySales": null,
+      "monthlyProfit": null,
+      "pv": null,
+      "followers": null,
+      "kind": "site",
+      "category": "Webサイト",
+      "tags": [
+        "購入後のサポートあり",
+        "サイト移行代行可能",
+        "本人確認",
+        "カード決済対応"
+      ],
+      "summary": "お金と暮らしをテーマにしたWebメディアの事業譲渡案件です。2020年9月から自主運営し、記事はすべて自社制作のオリジナルコンテンツ。ドメインやWordPressの記事・画像・テーマ・プラグイン設定に加え、記事の著作権も譲渡対象です。現在は未収益で、既存コンテンツを活用した広告・アフィリエイトによる収益化に取り組める段階です。譲渡後は1ヶ月間のサポートに対応します。",
+      "saleReason": "運営リソース不足/別事業に注力するため",
+      "firstSeenAt": "2026-12-21",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-21",
+          "price": 200000
+        }
+      ]
+    },
+    {
+      "id": 23997,
+      "title": "【28日間1,404PV・147記事】AI・テクノロジー情報メディア",
+      "url": "https://rakkoma.com/project/detail/23997",
+      "publishedAt": "2026-12-21",
+      "price": 200000,
+      "monthlySales": null,
+      "monthlyProfit": null,
+      "pv": null,
+      "followers": null,
+      "kind": "site",
+      "category": "Webサイト",
+      "tags": [
+        "購入後のサポートあり",
+        "サイト移行代行可能",
+        "本人確認",
+        "カード決済対応"
+      ],
+      "summary": "AI・テクノロジーを中心に、エンタメやゲームも扱うWebメディア。2021年3月に運営を開始し、掲載記事はすべて自社制作のオリジナルコンテンツです。ドメイン、WordPressの記事・画像・テーマ・プラグイン設定に加え、記事の著作権も譲渡対象です。現時点の売上・利益は0円で、既存コンテンツを土台に広告やアフィリエイトによる収益化を目指す段階です。譲渡後は1ヶ月間のサポートが受けられます。",
+      "saleReason": "運営リソース不足/別事業に注力するため",
+      "firstSeenAt": "2026-12-21",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-21",
+          "price": 200000
+        }
+      ]
+    },
+    {
+      "id": 23591,
+      "title": "【9.4万人フォロワー】女性フォロワー86％・属人性のない料理系リポストアカウント／幅広いジャンルへの転用も可能",
+      "url": "https://rakkoma.com/project/detail/23591",
+      "publishedAt": "2026-11-17",
+      "price": 650000,
+      "monthlySales": null,
+      "monthlyProfit": null,
+      "pv": null,
+      "followers": 94897,
+      "kind": "account",
+      "category": "SNS・アカウント",
+      "tags": [
+        "本人確認"
+      ],
+      "summary": "忙しい女性や子育て世代向けに、簡単料理・レシピを発信するInstagramリポストアカウント。国内フォロワーが約96％を占め、35～54歳の女性が中心です。直近の投稿は1～3万回程度の再生実績があり、転載許可取得後の投稿作業は1本約10分。外注費や有料ツールの固定費はありません。現在は収益がありませんが、過去にPR案件での収益化実績があり、投稿頻度の改善やストーリーズの活用、アフィリエイト導入などに展開余地があります。なお、過去の違反により2027年4月15日までライブ配信機能が利用できません。",
+      "saleReason": "運営リソース不足/閉鎖",
+      "firstSeenAt": "2026-12-21",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-21",
+          "price": 650000
+        }
+      ]
+    },
+    {
+      "id": 23539,
+      "title": "【収益化済・登録者7万人以上】最高月収300万円｜ドラレコ系ショート動画YouTubeチャンネル",
+      "url": "https://rakkoma.com/project/detail/23539",
+      "publishedAt": "2026-11-10",
+      "price": 41000000,
+      "monthlySales": 751867,
+      "monthlyProfit": 751867,
+      "pv": null,
+      "followers": 74000,
+      "kind": "account",
+      "category": "YouTube",
+      "tags": [
+        "収益化審査通過",
+        "売上横ばい",
+        "本人確認"
+      ],
+      "summary": "ドラレコ映像を中心に発信する非属人型YouTubeチャンネルです。累計視聴回数は約5億回以上、累計推定収益は約2,000万円で、公開中のショート動画は900本以上。スマホで動画・画像編集から投稿まで約1時間で完結でき、現在も広告収益が発生しています。なお、著作権ストライクが現在2件あり、うち1件は2026年11月27日に解除予定です。また、ガイドライン違反の警告があります。",
+      "saleReason": "別事業に注力するため",
+      "firstSeenAt": "2026-12-21",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-21",
+          "price": 41000000
+        }
+      ]
+    },
+    {
+      "id": 22327,
+      "title": "【登録者数6万人以上】脳トレのYouTubeチャンネルと関連するサイト",
+      "url": "https://rakkoma.com/project/detail/22327",
+      "publishedAt": "2026-07-06",
+      "price": 8900000,
+      "monthlySales": 133867,
+      "monthlyProfit": 130867,
+      "pv": null,
+      "followers": 63000,
+      "kind": "account",
+      "category": "YouTube",
+      "tags": [
+        "購入後のサポートあり",
+        "収益化審査通過",
+        "売上横ばい",
+        "本人確認"
+      ],
+      "summary": "脳トレ・認知機能トレーニングをテーマに、間違い探しを中心としたYouTubeチャンネルとプリント教材Webサイトの運営事業。既存動画の構成を活用し、問題作成・素材制作・編集・音声収録の型を引き継げます。高齢者向けサービスや介護・デイサービスとの連携にも活用可能で、AIツール導入による制作効率化の余地があります。",
+      "saleReason": "別事業に注力するため",
+      "firstSeenAt": "2026-12-21",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-21",
+          "price": 8900000
+        }
+      ]
+    },
+    {
+      "id": 23983,
+      "title": "【950記事以上・運営歴2年】ピラティス特化サイト｜SEO上位記事多数・運用マニュアル付き",
+      "url": "https://rakkoma.com/project/detail/23983",
+      "publishedAt": "2026-12-18",
+      "price": 1030000,
+      "monthlySales": 44717,
+      "monthlyProfit": 43727,
+      "pv": 8000,
+      "followers": null,
+      "kind": "site",
+      "category": "Webサイト",
+      "tags": [
+        "購入後のサポートあり",
+        "売上上昇",
+        "サイト移行代行無料",
+        "本人確認"
+      ],
+      "summary": "ピラティススタジオの地域別ランキングや店舗別の口コミ・評判を扱うアフィリエイトサイトです。記事は共通テンプレートに基づいており、AI活用や外注化に取り組みやすい構成。店舗別記事は対象サービスの店舗を約9割網羅し、新店への対応と既存情報の更新が運用の中心です。スタジオとの相互リンクによる被リンクも獲得しており、広告導線の改善や未開拓地域の記事追加などで収益拡大を目指せます。",
+      "saleReason": "別事業に注力するため",
+      "firstSeenAt": "2026-12-18",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-18",
+          "price": 1280000
+        },
+        {
+          "date": "2026-12-22",
+          "price": 1030000
+        }
+      ]
+    },
+    {
+      "id": 23979,
+      "title": "切り抜き：登録者5.5万人・年間収益258万円｜音楽・ゲーム収益化済みYouTube2ch",
+      "url": "https://rakkoma.com/project/detail/23979",
+      "publishedAt": "2026-12-17",
+      "price": 4500000,
+      "monthlySales": 83930,
+      "monthlyProfit": 83930,
+      "pv": null,
+      "followers": 55466,
+      "kind": "account",
+      "category": "YouTube",
+      "tags": [
+        "購入後のサポートあり",
+        "収益化審査通過",
+        "売上下落",
+        "本人確認"
+      ],
+      "summary": "音楽系Shortsとゲーム攻略・解説の横長動画を扱うYouTubeチャンネル2本の譲渡案件。顔出し・肉声を使わず、属人性のない運営が特徴です。両チャンネルともYouTubeショッピング アフィリエイトプログラムの審査に通過済み。公開済み動画に加え、AI自動化システムや制作手順、外注の段取りも引き継ぎ、譲渡後1か月のチャットサポートが付属します。投稿ペースを増やす余地があり、既存の動画事業への追加にも適しています。",
+      "saleReason": "別事業に注力するため",
+      "firstSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-17",
+          "price": 5000000
+        },
+        {
+          "date": "2026-12-19",
+          "price": 4750000
+        },
+        {
+          "date": "2026-12-22",
+          "price": 4500000
+        }
+      ]
+    },
+    {
+      "id": 23928,
+      "title": "【写真整理】カメラロールを左右スワイプで仕分けして空き容量を増やすiOSアプリ｜サーバー費0円",
+      "url": "https://rakkoma.com/project/detail/23928",
+      "publishedAt": "2026-12-15",
+      "price": 100000,
+      "monthlySales": null,
+      "monthlyProfit": null,
+      "pv": null,
+      "followers": null,
+      "kind": "other",
+      "category": "アプリ",
+      "tags": [
+        "購入後のサポートあり",
+        "本人確認",
+        "カード決済対応"
+      ],
+      "summary": "写真・動画の整理を支援するiOSアプリ。スクリーンショット・容量の大きい動画・月別などから整理対象を選べ、操作の取り消しや節約容量・整理履歴の確認にも対応しています。広告と買い切り500円のPro課金を導入。現状の収益はごく小規模で、集客施策は未実施、配信は日本のみです。ソースコードに加え、ビルド・更新、広告IDの差し替え、課金引き継ぎの手順を共有し、譲渡後2週間の質問対応が付属します。",
+      "saleReason": "別事業に注力するため",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-16",
+          "price": 200000
+        },
+        {
+          "date": "2026-12-22",
+          "price": 100000
+        }
+      ]
+    },
+    {
+      "id": 23927,
+      "title": "【子育て・家事支援】撮るだけで子ども服を自動切り抜き＆サイズ・お下がり管理できるiOSアプリ｜サーバー費0円",
+      "url": "https://rakkoma.com/project/detail/23927",
+      "publishedAt": "2026-12-15",
+      "price": 100000,
+      "monthlySales": null,
+      "monthlyProfit": null,
+      "pv": null,
+      "followers": null,
+      "kind": "other",
+      "category": "アプリ",
+      "tags": [
+        "購入後のサポートあり",
+        "本人確認",
+        "カード決済対応"
+      ],
+      "summary": "子ども服の整理と買い足しを支援するiOSアプリ事業。写真やデータは端末内のみで管理する設計です。保育園・幼稚園用ストックの充足確認に加え、サイズアウトした服を着用時期やメモとともに残せる「思い出ボックス」を搭載。無料版の広告と買い切り500円のPro版による収益化設計があります。現状の収益はごく小規模で、集客施策は未実施、配信は日本のみです。ソース一式やビルド・更新手順を引き継ぎ、譲渡後2週間の質問対応も含まれます。",
+      "saleReason": "別事業に注力するため",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-16",
+          "price": 200000
+        },
+        {
+          "date": "2026-12-22",
+          "price": 100000
+        }
+      ]
+    },
+    {
+      "id": 23926,
+      "title": "【ムダ毛ケア管理】部位ごとの次回ケア日を通知で知らせる脱毛リマインダーiOSアプリ｜サーバー費0円",
+      "url": "https://rakkoma.com/project/detail/23926",
+      "publishedAt": "2026-12-15",
+      "price": 100000,
+      "monthlySales": null,
+      "monthlyProfit": null,
+      "pv": null,
+      "followers": null,
+      "kind": "other",
+      "category": "アプリ",
+      "tags": [
+        "購入後のサポートあり",
+        "本人確認",
+        "カード決済対応"
+      ],
+      "summary": "ムダ毛ケアの実施記録と次回予定を管理するiOSアプリ事業。家庭用光美容器から医療レーザー、サロン、シェービングまで複数のケア方法をまとめて管理でき、照射レベルや肌の状態も記録可能です。Proでは複数部位の一括記録、カートリッジの残ショット数、コースの残り回数・有効期限の管理にも対応。集客未実施の公開初期案件で、現時点の収益はごく小さい段階です。ソースコードやビルド・更新手順の引き継ぎに加え、譲渡後2週間の質問対応が含まれます。",
+      "saleReason": "別事業に注力するため",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-16",
+          "price": 200000
+        },
+        {
+          "date": "2026-12-22",
+          "price": 100000
+        }
+      ]
+    },
+    {
+      "id": 22295,
+      "title": "農家同士のスキルシェアLINEミニアプリ農家登録数200人以上",
+      "url": "https://rakkoma.com/project/detail/22295",
+      "publishedAt": "2026-07-03",
+      "price": 4000000,
+      "monthlySales": 0,
+      "monthlyProfit": 0,
+      "pv": 0,
+      "followers": null,
+      "kind": "site",
+      "category": "アプリ",
+      "tags": [
+        "全て外注運営（引継ぎ可能）",
+        "本人確認"
+      ],
+      "summary": "農業の栽培技術や経営課題に関する、経験豊富な農家・専門家へ相談できるプラットフォーム。作物や相談内容に応じたアドバイザー検索・募集、チャットや写真による相談に対応し、栽培から病害虫対策、販路開拓、資金調達まで幅広く扱います。登録・相談は無料で、満足時のみ任意のおひねりを支払う仕組みです。",
+      "saleReason": "別事業に注力するため/閉鎖",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-16",
+          "price": 4250000
+        },
+        {
+          "date": "2026-12-22",
+          "price": 4000000
+        }
+      ]
+    },
+    {
+      "id": 23929,
+      "title": "【スニーカー管理】コレクションの棚・着用ログ・1回あたりコストを記録するiOSアプリ｜サーバー費0円",
+      "url": "https://rakkoma.com/project/detail/23929",
+      "publishedAt": "2026-12-14",
+      "price": 100000,
+      "monthlySales": null,
+      "monthlyProfit": null,
+      "pv": null,
+      "followers": null,
+      "kind": "other",
+      "category": "アプリ",
+      "tags": [
+        "購入後のサポートあり",
+        "本人確認",
+        "カード決済対応"
+      ],
+      "summary": "スニーカーの収集・着用記録を管理するiOSアプリの事業譲渡案件です。iOS 17以上では端末内で写真の背景を自動切り抜きでき、ブランド・サイズ・状態別の絞り込みや、売却額付きのアーカイブ機能も備えています。無料版は広告付き・5足まで、買い切り500円のPro版では登録数が無制限になります。公開直後で収益はごく小さく、集客施策は未実施、配信は日本のみです。ソース一式とビルド・更新等の手順を引き継ぎ、譲渡後2週間の質問対応も受けられます。",
+      "saleReason": "別事業に注力するため",
+      "firstSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-14",
+          "price": 180000
+        },
+        {
+          "date": "2026-12-22",
+          "price": 100000
+        }
+      ]
+    },
+    {
+      "id": 23103,
+      "title": "【月7,000PV以上】外構・庭リフォーム特化SEOメディア｜造園・外構事業者の集客にも活用可能",
+      "url": "https://rakkoma.com/project/detail/23103",
+      "publishedAt": "2026-09-24",
+      "price": 198000,
+      "monthlySales": 0,
+      "monthlyProfit": -1000,
+      "pv": 7612,
+      "followers": null,
+      "kind": "site",
+      "category": "Webサイト",
+      "tags": [
+        "購入後のサポートあり",
+        "アクセス横ばい",
+        "売上横ばい",
+        "SC連携",
+        "GA連携",
+        "サイト移行代行無料",
+        "本人確認",
+        "カード決済対応"
+      ],
+      "summary": "外構・庭リフォーム・造園を扱うWordPressメディア事業。和モダン、日本庭園、庭木、竹垣、砂利、庭池といった専門性の高いテーマから、駐車場・コンクリート施工・外構工事まで幅広く掲載しています。アフィリエイトに加え、Google AdSenseやAmazon・楽天の商品紹介にも対応。既存コンテンツを活用しつつ、自社の相談・現地調査・見積もり導線へ転換する運用も可能です。",
+      "saleReason": "別事業に注力するため",
+      "firstSeenAt": "2026-12-13",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "price": 298000
+        },
+        {
+          "date": "2026-12-22",
+          "price": 198000
+        }
+      ]
+    },
+    {
+      "id": 23872,
+      "title": "【リアルタイム譲渡対応・移行作業不要】人力執筆1,016記事｜長期更新なしでも月間1.1万PV・アクセス回復中のエンタメブログ",
+      "url": "https://rakkoma.com/project/detail/23872",
+      "publishedAt": "2026-12-10",
+      "price": 220000,
+      "monthlySales": 3568,
+      "monthlyProfit": 3138,
+      "pv": 11860,
+      "followers": null,
+      "kind": "site",
+      "category": "Webサイト",
+      "tags": [
+        "購入後のサポートあり",
+        "アクセス上昇",
+        "売上急上昇",
+        "SC連携",
+        "GA連携",
+        "サイト移行代行可能",
+        "本人確認",
+        "カード決済対応"
+      ],
+      "summary": "YouTuber・インフルエンサーの人物情報や芸能、花火大会・お祭りなどを扱うWordPressメディア。プロフィール・経歴など継続的な検索需要が見込める記事を蓄積し、AdSense・adstirで収益化しています。下書き417記事の再活用や既存記事のリライト、内部リンクの整備、SNSによる集客経路の拡大など、既存コンテンツを生かした運営施策を検討できます。",
+      "saleReason": "運営リソース不足/別事業に注力するため",
+      "firstSeenAt": "2026-12-10",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-10",
+          "price": 450000
+        },
+        {
+          "date": "2026-12-11",
+          "price": 360000
+        },
+        {
+          "date": "2026-12-19",
+          "price": 280000
+        },
+        {
+          "date": "2026-12-22",
+          "price": 220000
+        }
+      ]
+    },
+    {
+      "id": 23866,
+      "title": "【子育て支援】3タップで子どもに時間を知らせるタイマー＆じかんわりアプリ",
+      "url": "https://rakkoma.com/project/detail/23866",
+      "publishedAt": "2026-12-10",
+      "price": 100000,
+      "monthlySales": 0,
+      "monthlyProfit": 0,
+      "pv": null,
+      "followers": null,
+      "kind": "other",
+      "category": "アプリ",
+      "tags": [
+        "購入後のサポートあり",
+        "本人確認",
+        "カード決済対応"
+      ],
+      "summary": "子どもの遊び時間の管理を支援する子育て向けiOSアプリ事業です。写真を使ったアラートや利用時間の集計・グラフ表示を備え、無料版の広告と300円の買い切り課金を導入しています。写真やプロフィールは端末内に保存され、アカウント登録なしで利用可能。React Native（Expo）＋TypeScriptで開発され、ソース一式・仕様メモ・テスト・ビルド設定も譲渡対象です。収益実績はまだごく小さく、集客施策は未実施のため、今後の認知拡大に取り組む余地があります。",
+      "saleReason": "別事業に注力するため",
+      "firstSeenAt": "2026-12-10",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-10",
+          "price": 180000
+        },
+        {
+          "date": "2026-12-22",
+          "price": 100000
+        }
+      ]
+    },
+    {
+      "id": 23865,
+      "title": "【世界100か所・配信中の公式ライブカメラ】地図から旅気分を味わう絶景アプリ｜維持費0円",
+      "url": "https://rakkoma.com/project/detail/23865",
+      "publishedAt": "2026-12-10",
+      "price": 100000,
+      "monthlySales": 0,
+      "monthlyProfit": 0,
+      "pv": null,
+      "followers": null,
+      "kind": "other",
+      "category": "アプリ",
+      "tags": [
+        "購入後のサポートあり",
+        "本人確認",
+        "カード決済対応"
+      ],
+      "summary": "世界各地のライブ映像を楽しめる旅行・レジャー向けアプリ事業。エリアや時間帯などの絞り込み検索、ランダム表示、お気に入り・訪問記録機能を備えています。アカウント登録やアプリ内課金は不要で、広告を搭載。スポットはデータファイルへの追記で追加でき、季節行事や新設カメラに合わせた拡充が可能です。公開間もなく収益実績はなく、集客施策も未実施のため、買収後の利用者獲得が今後の取り組みとなります。",
+      "saleReason": "別事業に注力するため",
+      "firstSeenAt": "2026-12-10",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-10",
+          "price": 180000
+        },
+        {
+          "date": "2026-12-22",
+          "price": 100000
+        }
+      ]
+    },
+    {
+      "id": 23867,
+      "title": "【恋愛イベントから逆算】辛口キューピッドが背中を押す恋活カウントダウンアプリ",
+      "url": "https://rakkoma.com/project/detail/23867",
+      "publishedAt": "2026-12-09",
+      "price": 100000,
+      "monthlySales": null,
+      "monthlyProfit": null,
+      "pv": null,
+      "followers": null,
+      "kind": "other",
+      "category": "アプリ",
+      "tags": [
+        "購入後のサポートあり",
+        "本人確認",
+        "カード決済対応"
+      ],
+      "summary": "目標日に向けた恋活の実践を支援するアプリ事業です。利用者の進捗に応じた行動提案に加え、行動ログや達成率の可視化、SNS共有、目標達成後の卒業モードを備えています。300円の買い切り課金とAdMob広告を導入済みですが、収益化は初期段階です。React Native（Expo）＋TypeScript製で、ソース一式や文言データ、テスト、ビルド設定も譲渡対象。データ追加によるコンテンツ拡充や、未着手の集客施策に取り組む余地があります。",
+      "saleReason": "別事業に注力するため",
+      "firstSeenAt": "2026-12-09",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-09",
+          "price": 130000
+        },
+        {
+          "date": "2026-12-22",
+          "price": 100000
+        }
+      ]
+    },
+    {
+      "id": 23837,
+      "title": "【登録者2,040人超え！】海外の反応日本称賛系YouTubeチャンネルの譲渡【警告・違反なし】",
+      "url": "https://rakkoma.com/project/detail/23837",
+      "publishedAt": "2026-12-07",
+      "price": 200000,
+      "monthlySales": 79072,
+      "monthlyProfit": 79072,
+      "pv": null,
+      "followers": 2040,
+      "kind": "account",
+      "category": "YouTube",
+      "tags": [
+        "購入後のサポートあり",
+        "収益化審査通過",
+        "本人確認",
+        "カード決済対応"
+      ],
+      "summary": "日本称賛ジャンルの非属人型YouTubeチャンネル。ChatGPTで台本を作成し、Vrewで編集する、顔出し・声出し不要の運用です。台本・動画制作マニュアル、外注募集文、サムネイルのテンプレートを引き継げるほか、譲渡後1ヶ月のチャットサポートも付属。好意的なコメントが多数寄せられており、動画の早期アクセスを特典とするメンバーシップには現在9人が加入しています。",
+      "saleReason": "別事業に注力するため",
+      "firstSeenAt": "2026-12-07",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-07",
+          "price": 390000
+        },
+        {
+          "date": "2026-12-09",
+          "price": 310000
+        },
+        {
+          "date": "2026-12-22",
+          "price": 200000
+        }
+      ]
+    },
+    {
+      "id": 23818,
+      "title": "【シニア向けスマホ解説｜登録者2.4万人・最高103万回再生】企画〜投稿予約までの自動化プログラム付き・顔出し肉声なしYouTubeチャンネル",
+      "url": "https://rakkoma.com/project/detail/23818",
+      "publishedAt": "2026-12-07",
+      "price": 900000,
+      "monthlySales": 6985,
+      "monthlyProfit": 5985,
+      "pv": null,
+      "followers": 23000,
+      "kind": "account",
+      "category": "YouTube",
+      "tags": [
+        "購入後のサポートあり",
+        "収益化審査通過",
+        "売上急上昇",
+        "本人確認"
+      ],
+      "summary": "シニア層にスマホの使い方や詐欺対策、銀行・決済サービスの制度変更を解説するYouTubeチャンネル。音声合成と操作画面・イラストで動画を構成し、台本ルールや過去動画の分析結果を含む運営マニュアルも譲渡対象です。制作プログラムは視聴維持率・クリック率の分析にも対応し、次の企画に反映できます。譲渡後1か月間は、制作環境の導入から最初の1本の公開予約までチャットでサポート。希望に応じて公式LINEも追加費用なしで引き継げます。",
+      "saleReason": "別事業に注力するため",
+      "firstSeenAt": "2026-12-07",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-07",
+          "price": 1849000
+        },
+        {
+          "date": "2026-12-08",
+          "price": 1599000
+        },
+        {
+          "date": "2026-12-09",
+          "price": 1349000
+        },
+        {
+          "date": "2026-12-10",
+          "price": 1099000
+        },
+        {
+          "date": "2026-12-14",
+          "price": 900000
+        }
+      ]
+    },
+    {
+      "id": 23793,
+      "title": "【訳あり】【11月収益30万円・登録者5,600人】視聴者の83%が55歳以上・女性80%｜シニア向け朗読ドラマのYouTubeチャンネル（顔出し・肉声なし）",
+      "url": "https://rakkoma.com/project/detail/23793",
+      "publishedAt": "2026-12-03",
+      "price": 1080000,
+      "monthlySales": 302082,
+      "monthlyProfit": 271082,
+      "pv": null,
+      "followers": 5600,
+      "kind": "account",
+      "category": "YouTube",
+      "tags": [
+        "購入後のサポートあり",
+        "収益化審査通過",
+        "売上上昇",
+        "本人確認"
+      ],
+      "summary": "シニア世代に向け、嫁姑や熟年夫婦を題材とした創作朗読ドラマを配信するYouTubeチャンネル。直近28日で52.7万回再生、月間視聴者数7.6万人の実績があります。公開動画は110本で、2～3日に1本のペースで投稿。売主の制作環境では、制作から投稿まで1本約3時間が目安です。収益源は広告のみで、商品・サービス紹介やメンバーシップなどは未展開。譲渡後2週間の質問対応があります。なお、2026年に収益化停止が2回あり、いずれも再開済みですが、今後の収益化は保証されません。",
+      "saleReason": "運営リソース不足/別事業に注力するため",
+      "firstSeenAt": "2026-12-04",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-04",
+          "price": 1580000
+        },
+        {
+          "date": "2026-12-16",
+          "price": 1330000
+        },
+        {
+          "date": "2026-12-22",
+          "price": 1080000
+        }
+      ]
+    },
+    {
+      "id": 23792,
+      "title": "【28日間で収益36万円・低コスト運営】非属人型プロ野球YouTube｜AI制作システム・運営マニュアル付き",
+      "url": "https://rakkoma.com/project/detail/23792",
+      "publishedAt": "2026-12-03",
+      "price": 3000000,
+      "monthlySales": 180000,
+      "monthlyProfit": 170000,
+      "pv": null,
+      "followers": 4000,
+      "kind": "account",
+      "category": "YouTube",
+      "tags": [
+        "購入後のサポートあり",
+        "収益化審査通過",
+        "売上急上昇",
+        "本人確認"
+      ],
+      "summary": "プロ野球の球団経営や球場、歴史、制度、データ分析を扱う長尺解説型YouTubeチャンネルです。速報に依存しないテーマを中心に、運営休止中も過去動画の再生が伸び、複数動画から広告収益が発生しています。特定球団に限定せず、12球団を横断した企画展開が可能です。主な運営業務は企画選定、AIへの制作指示、完成動画の確認・修正、投稿。未制作の企画ストックも譲渡予定で、譲渡後30日間は原則チャットで制作環境や運営方法の引き継ぎ支援を受けられます。",
+      "saleReason": "運営リソース不足",
+      "firstSeenAt": "2026-12-04",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-04",
+          "price": 4400000
+        },
+        {
+          "date": "2026-12-07",
+          "price": 4150000
+        },
+        {
+          "date": "2026-12-14",
+          "price": 3500000
+        },
+        {
+          "date": "2026-12-22",
+          "price": 3000000
+        }
+      ]
+    },
+    {
+      "id": 23413,
+      "title": "【個人運営でも累計売上35万円超】法人様におすすめ！「税」に親和性の高いドメイン（高案件と融和性あり）",
+      "url": "https://rakkoma.com/project/detail/23413",
+      "publishedAt": "2026-10-28",
+      "price": 150000,
+      "monthlySales": 0,
+      "monthlyProfit": 0,
+      "pv": 82,
+      "followers": null,
+      "kind": "site",
+      "category": "Webサイト",
+      "tags": [
+        "アクセス横ばい",
+        "SC連携",
+        "GA連携",
+        "サイト移行代行無料",
+        "本人確認",
+        "カード決済対応"
+      ],
+      "summary": "税理士紹介・税金分野に特化したWebメディア。税理士事務所勤務10年と税理士への依頼15年の両視点を生かした13記事を掲載し、年間を通じて需要がある法人の決算・申告案件を中心に扱っています。現在は検索順位の下落によりPVがほとんどない状況ですが、専門家監修の追加などによる改善や、税理士事務所への直接送客、転職・経理代行分野への展開が考えられます。",
+      "saleReason": "別事業に注力するため",
+      "firstSeenAt": "2026-12-03",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-03",
+          "price": 240000
+        },
+        {
+          "date": "2026-12-18",
+          "price": 190000
+        },
+        {
+          "date": "2026-12-22",
+          "price": 150000
+        }
+      ]
+    },
+    {
+      "id": 23651,
+      "title": "【海外＆国内クラウドファンディングでの先行販売実績あり】スニーカー輸入EC クラファン成立・LINE友だち798人・在庫／仕入先（代理店契約）引継ぎ可",
+      "url": "https://rakkoma.com/project/detail/23651",
+      "publishedAt": "2026-11-24",
+      "price": 200000,
+      "monthlySales": 0,
+      "monthlyProfit": -16587,
+      "pv": 819,
+      "followers": null,
+      "kind": "site",
+      "category": "EC・物販",
+      "tags": [
+        "購入後のサポートあり",
+        "本人確認",
+        "カード決済対応"
+      ],
+      "summary": "海外メーカー製の3Dプリントスニーカーを扱う輸入EC事業。布や接着剤を使わない一体成型と、格子構造による通気性・軽さが特徴の商品をShopifyで販売しています。男女兼用23〜31cm・3色を展開し、ルームシューズやサンダルも登録済みです。輸入後は物流倉庫から発送する運営体制で、広告素材・配信データも引継ぎ対象。メーカー対応や輸入・通関、広告設定などの引継ぎサポートがあり、広告運用の改善や関連商品の訴求による拡販余地があります。",
+      "saleReason": "別事業に注力するため",
+      "firstSeenAt": "2026-11-24",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-11-24",
+          "price": 500000
+        },
+        {
+          "date": "2026-12-02",
+          "price": 400000
+        },
+        {
+          "date": "2026-12-08",
+          "price": 300000
+        },
+        {
+          "date": "2026-12-21",
+          "price": 200000
+        }
+      ]
+    },
+    {
+      "id": 23646,
+      "title": "【12月発生売上27,160円】通信速度計測とスマホ料金プランの比較ができるスマホWEBメディア【WordPress運用】",
+      "url": "https://rakkoma.com/project/detail/23646",
+      "publishedAt": "2026-11-24",
+      "price": 780000,
+      "monthlySales": 0,
+      "monthlyProfit": 0,
+      "pv": 7630,
+      "followers": null,
+      "kind": "site",
+      "category": "Webサイト",
+      "tags": [
+        "購入後のサポートあり",
+        "アクセス急上昇",
+        "売上急上昇",
+        "SC連携",
+        "GA連携",
+        "サイト移行代行無料",
+        "本人確認"
+      ],
+      "summary": "格安SIM・携帯キャリアの選び方を発信するWebメディアです。公開済み161記事を有し、月間約5,000〜7,000PVを獲得。比較や具体的な判断材料まで踏み込んだ記事を展開しています。基本的なWordPress操作で運営でき、下書き記事の公開によるコンテンツ拡充や、ASPの広告提携承認後の収益機会拡大が見込めます。",
+      "saleReason": "別事業に注力するため",
+      "firstSeenAt": "2026-11-24",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-11-24",
+          "price": 1800000
+        },
+        {
+          "date": "2026-11-27",
+          "price": 1550000
+        },
+        {
+          "date": "2026-12-05",
+          "price": 980000
+        },
+        {
+          "date": "2026-12-22",
+          "price": 780000
+        }
+      ]
+    },
+    {
+      "id": 23571,
+      "title": "【収益化済・登録者1,500人】大人女優紹介チャンネル｜非属人運営・運営マニュアル譲渡",
+      "url": "https://rakkoma.com/project/detail/23571",
+      "publishedAt": "2026-11-13",
+      "price": 80000,
+      "monthlySales": 973,
+      "monthlyProfit": 973,
+      "pv": null,
+      "followers": 1518,
+      "kind": "account",
+      "category": "SNS・アカウント",
+      "tags": [
+        "収益化審査通過",
+        "本人確認",
+        "カード決済対応"
+      ],
+      "summary": "過去に活躍した大人女優の紹介・解説を行うYouTubeチャンネル。6〜8分前後の横型動画が中心で、視聴者は主に40〜60代以上の男性です。YouTubeからXへ誘導する収益導線を活用してきました。無料ツールを使ったシンプルな制作工程で、運営コストを抑えやすい点が特徴です。ショート動画への展開余地もあります。現在は約2か月更新を停止しており、再開後の再生数は未確定です。また、一部動画には広告制限があります。",
+      "saleReason": "別事業に注力するため",
+      "firstSeenAt": "2026-11-24",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-11-24",
+          "price": 190000
+        },
+        {
+          "date": "2026-11-26",
+          "price": 150000
+        },
+        {
+          "date": "2026-12-04",
+          "price": 100000
+        },
+        {
+          "date": "2026-12-22",
+          "price": 80000
+        }
+      ]
+    },
+    {
+      "id": 21595,
+      "title": "【毎月5万円前後の収益】記事数600以上のVTuber特化サイト！アップデート被弾なし/完全新規ドメインホワイトハック運用",
+      "url": "https://rakkoma.com/project/detail/21595",
+      "publishedAt": "2026-04-16",
+      "price": 760000,
+      "monthlySales": 30750,
+      "monthlyProfit": 30750,
+      "pv": 91588,
+      "followers": null,
+      "kind": "site",
+      "category": "Webサイト",
+      "tags": [
+        "購入後のサポートあり",
+        "アクセス横ばい",
+        "売上横ばい",
+        "SC連携",
+        "GA連携",
+        "サイト移行代行無料",
+        "本人確認"
+      ],
+      "summary": "VTuberに関する情報を扱う特化型Webメディア。長期的なアクセスが見込める記事で構成され、特定の記事にPVが偏りにくい点が特徴です。AIを使用せず制作したオリジナルコンテンツを掲載し、WordPressテーマ「JIN」とエックスサーバーで運営しています。記事構成がテンプレート化されているため、外注ライターによる運用も可能。希望者には譲渡後1か月間のチャットサポートや広告会社の紹介にも対応します。",
+      "saleReason": "別事業に注力するため",
+      "firstSeenAt": "2026-11-24",
+      "lastSeenAt": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-11-24",
+          "price": 960000
+        },
+        {
+          "date": "2026-12-13",
+          "price": 760000
         }
       ]
     },
@@ -93,32 +2006,6 @@
       ]
     },
     {
-      "id": 24016,
-      "title": "【フォロワー1.2万人】教養系のAIアニメーション動画アカウント 【非属人】",
-      "url": "https://rakkoma.com/project/detail/24016",
-      "publishedAt": "2026-12-21",
-      "price": 500000,
-      "monthlySales": null,
-      "monthlyProfit": null,
-      "pv": null,
-      "followers": 12000,
-      "kind": "account",
-      "category": "SNS・アカウント",
-      "tags": [
-        "本人確認"
-      ],
-      "summary": "お金や社会制度をテーマにしたAIアニメーション動画を投稿するInstagramアカウントです。最高再生数81.6万回の実績があり、フォロワー基盤を活かしたアフィリエイトなどへの活用が可能です。現在は未収益化で、収益化施策はこれからの段階です。同様のコンテンツを継続するには、動画制作に用いるClaude CodeなどのAI活用スキルが必要です。",
-      "saleReason": "閉鎖",
-      "firstSeenAt": "2026-12-21",
-      "lastSeenAt": "2026-12-21",
-      "priceHistory": [
-        {
-          "date": "2026-12-21",
-          "price": 500000
-        }
-      ]
-    },
-    {
       "id": 24013,
       "title": "【山陰エリア特化】Instagramフォロワー4,325人・直近30日間37万回閲覧！グルメ・地域情報メディア",
       "url": "https://rakkoma.com/project/detail/24013",
@@ -142,268 +2029,6 @@
         {
           "date": "2026-12-21",
           "price": 250000
-        }
-      ]
-    },
-    {
-      "id": 24010,
-      "title": "訳あり：【最高月収26万円】登録者2万人↑大人気ゲーム雑学アカウント",
-      "url": "https://rakkoma.com/project/detail/24010",
-      "publishedAt": "2026-12-21",
-      "price": 300000,
-      "monthlySales": 0,
-      "monthlyProfit": 0,
-      "pv": null,
-      "followers": 20000,
-      "kind": "account",
-      "category": "SNS・アカウント",
-      "tags": [
-        "売上急落",
-        "本人確認",
-        "カード決済対応"
-      ],
-      "summary": "マインクラフトの雑学・キュレーションを発信する、ショート動画中心のYouTubeチャンネルです。知名度の高いゲームを扱い、ネタを確保しやすい点が特徴。制作には無料編集ソフト「YMM4」を使用し、簡単な動画編集とゲーム操作のスキルで運営できます。初期設定と過去動画データも引き継ぎ対象です。長尺動画の投稿による収益拡大や、編集の外注化による運営効率化も検討できます。",
-      "saleReason": "運営リソース不足/別事業に注力するため",
-      "firstSeenAt": "2026-12-21",
-      "lastSeenAt": "2026-12-21",
-      "priceHistory": [
-        {
-          "date": "2026-12-21",
-          "price": 300000
-        }
-      ]
-    },
-    {
-      "id": 24005,
-      "title": "【ロレックス特化メディア】月間約3,300PV・AdSense収益化済み｜独自モデル検索機能搭載｜高級腕時計専門サイト",
-      "url": "https://rakkoma.com/project/detail/24005",
-      "publishedAt": "2026-12-21",
-      "price": 100000,
-      "monthlySales": 1396,
-      "monthlyProfit": 196,
-      "pv": 4198,
-      "followers": null,
-      "kind": "site",
-      "category": "Webサイト",
-      "tags": [
-        "アクセス横ばい",
-        "売上下落",
-        "SC連携",
-        "GA連携",
-        "サイト移行代行無料",
-        "本人確認",
-        "カード決済対応"
-      ],
-      "summary": "ロレックスを中心に、購入方法やモデル比較、価格・正規店情報を扱う高級腕時計専門のWordPressメディア。運営者個人の知名度に依存せず、基本的なWordPress操作で既存コンテンツを活用した運営が可能です。買取・中古販売・修理サービスへの送客や、型番別コンテンツの拡充による収益源・集客の強化を検討できます。腕時計販売・買取事業者の集客用メディアとしても活用できる案件です。",
-      "saleReason": "運営リソース不足/別事業に注力するため",
-      "firstSeenAt": "2026-12-21",
-      "lastSeenAt": "2026-12-21",
-      "priceHistory": [
-        {
-          "date": "2026-12-21",
-          "price": 100000
-        }
-      ]
-    },
-    {
-      "id": 24004,
-      "title": "【公開247記事・AI更新OK・マニュアル付き】公式データと独自指数で比べる資格・転職情報サイト",
-      "url": "https://rakkoma.com/project/detail/24004",
-      "publishedAt": "2026-12-21",
-      "price": 200000,
-      "monthlySales": 0,
-      "monthlyProfit": -143,
-      "pv": 313,
-      "followers": null,
-      "kind": "site",
-      "category": "Webサイト",
-      "tags": [
-        "購入後のサポートあり",
-        "SC連携",
-        "GA連携",
-        "サイト移行代行可能",
-        "本人確認",
-        "カード決済対応"
-      ],
-      "summary": "国家資格から民間検定まで、取得方法や転職への活かし方を扱う資格比較メディアです。難易度に加え、費用・学習期間・更新の手間・仕事とのつながりも整理し、多角的な資格選びを支援しています。WordPressで運営しており、ドメイン・記事・画像・テーマ設定を譲渡。買主が有料テーマを購入しない場合は、無料テーマで再構築して引き渡すことも可能です。購入後の短期間の引き継ぎ説明は応相談となっています。",
-      "saleReason": "別事業に注力するため",
-      "firstSeenAt": "2026-12-21",
-      "lastSeenAt": "2026-12-21",
-      "priceHistory": [
-        {
-          "date": "2026-12-21",
-          "price": 200000
-        }
-      ]
-    },
-    {
-      "id": 24003,
-      "title": "【収益好調・600記事以上・運営歴2年半】SEO上位記事多数のマウスピース矯正特化サイト",
-      "url": "https://rakkoma.com/project/detail/24003",
-      "publishedAt": "2026-12-21",
-      "price": 5500000,
-      "monthlySales": 198880,
-      "monthlyProfit": 197890,
-      "pv": 4400,
-      "followers": null,
-      "kind": "site",
-      "category": "Webサイト",
-      "tags": [
-        "購入後のサポートあり",
-        "売上上昇",
-        "サイト移行代行無料",
-        "本人確認"
-      ],
-      "summary": "地域別のランキングとクリニック別の口コミ・評判を掲載する、マウスピース矯正特化のアフィリエイトサイトです。口コミ記事は主要サービスの提携クリニックを7～8割ほど網羅。新規提携先の記事追加や既存情報の更新を中心に運営でき、AI活用や外注化にも取り組みやすい構成です。未開拓地域の記事追加、リライト、広告導線の改善など、収益拡大に向けた施策も残されています。",
-      "saleReason": "別事業に注力するため",
-      "firstSeenAt": "2026-12-21",
-      "lastSeenAt": "2026-12-21",
-      "priceHistory": [
-        {
-          "date": "2026-12-21",
-          "price": 5500000
-        }
-      ]
-    },
-    {
-      "id": 24000,
-      "title": "【52記事・毎日更新】食・グルメ情報メディア運営中です",
-      "url": "https://rakkoma.com/project/detail/24000",
-      "publishedAt": "2026-12-21",
-      "price": 150000,
-      "monthlySales": null,
-      "monthlyProfit": null,
-      "pv": null,
-      "followers": null,
-      "kind": "site",
-      "category": "Webサイト",
-      "tags": [
-        "購入後のサポートあり",
-        "サイト移行代行可能",
-        "本人確認",
-        "カード決済対応"
-      ],
-      "summary": "食・グルメ分野のオリジナル記事を自社制作するWebメディア事業。ドメインに加え、WordPressの記事・画像・テーマ・プラグイン設定、自社制作記事の著作権を引き継げます。現在は未収益化で、既存コンテンツを土台に広告やアフィリエイトによる収益化に取り組める案件です。譲渡後は1ヶ月間のサポートに対応します。",
-      "saleReason": "運営リソース不足/別事業に注力するため",
-      "firstSeenAt": "2026-12-21",
-      "lastSeenAt": "2026-12-21",
-      "priceHistory": [
-        {
-          "date": "2026-12-21",
-          "price": 150000
-        }
-      ]
-    },
-    {
-      "id": 23999,
-      "title": "【53記事・毎日更新】美容・スキンケア情報メディア運営中",
-      "url": "https://rakkoma.com/project/detail/23999",
-      "publishedAt": "2026-12-21",
-      "price": 200000,
-      "monthlySales": null,
-      "monthlyProfit": null,
-      "pv": null,
-      "followers": null,
-      "kind": "site",
-      "category": "Webサイト",
-      "tags": [
-        "購入後のサポートあり",
-        "サイト移行代行可能",
-        "本人確認",
-        "カード決済対応"
-      ],
-      "summary": "美容・スキンケアをテーマにしたWebメディア事業。記事はすべて自社制作のオリジナルで、記事の著作権に加え、ドメインやWordPressの記事・画像・テーマ・プラグイン設定を引き継げます。現在は未収益の段階で、既存コンテンツを土台に広告やアフィリエイトによる収益化に取り組めます。譲渡後は1ヶ月間のサポートに対応します。",
-      "saleReason": "運営リソース不足/別事業に注力するため",
-      "firstSeenAt": "2026-12-21",
-      "lastSeenAt": "2026-12-21",
-      "priceHistory": [
-        {
-          "date": "2026-12-21",
-          "price": 200000
-        }
-      ]
-    },
-    {
-      "id": 23998,
-      "title": "【214記事・毎日更新】お金と暮らしのライフデザインメディア",
-      "url": "https://rakkoma.com/project/detail/23998",
-      "publishedAt": "2026-12-21",
-      "price": 200000,
-      "monthlySales": null,
-      "monthlyProfit": null,
-      "pv": null,
-      "followers": null,
-      "kind": "site",
-      "category": "Webサイト",
-      "tags": [
-        "購入後のサポートあり",
-        "サイト移行代行可能",
-        "本人確認",
-        "カード決済対応"
-      ],
-      "summary": "お金と暮らしをテーマにしたWebメディアの事業譲渡案件です。2020年9月から自主運営し、記事はすべて自社制作のオリジナルコンテンツ。ドメインやWordPressの記事・画像・テーマ・プラグイン設定に加え、記事の著作権も譲渡対象です。現在は未収益で、既存コンテンツを活用した広告・アフィリエイトによる収益化に取り組める段階です。譲渡後は1ヶ月間のサポートに対応します。",
-      "saleReason": "運営リソース不足/別事業に注力するため",
-      "firstSeenAt": "2026-12-21",
-      "lastSeenAt": "2026-12-21",
-      "priceHistory": [
-        {
-          "date": "2026-12-21",
-          "price": 200000
-        }
-      ]
-    },
-    {
-      "id": 23997,
-      "title": "【28日間1,404PV・147記事】AI・テクノロジー情報メディア",
-      "url": "https://rakkoma.com/project/detail/23997",
-      "publishedAt": "2026-12-21",
-      "price": 200000,
-      "monthlySales": null,
-      "monthlyProfit": null,
-      "pv": null,
-      "followers": null,
-      "kind": "site",
-      "category": "Webサイト",
-      "tags": [
-        "購入後のサポートあり",
-        "サイト移行代行可能",
-        "本人確認",
-        "カード決済対応"
-      ],
-      "summary": "AI・テクノロジーを中心に、エンタメやゲームも扱うWebメディア。2021年3月に運営を開始し、掲載記事はすべて自社制作のオリジナルコンテンツです。ドメイン、WordPressの記事・画像・テーマ・プラグイン設定に加え、記事の著作権も譲渡対象です。現時点の売上・利益は0円で、既存コンテンツを土台に広告やアフィリエイトによる収益化を目指す段階です。譲渡後は1ヶ月間のサポートが受けられます。",
-      "saleReason": "運営リソース不足/別事業に注力するため",
-      "firstSeenAt": "2026-12-21",
-      "lastSeenAt": "2026-12-21",
-      "priceHistory": [
-        {
-          "date": "2026-12-21",
-          "price": 200000
-        }
-      ]
-    },
-    {
-      "id": 23591,
-      "title": "【9.4万人フォロワー】女性フォロワー86％・属人性のない料理系リポストアカウント／幅広いジャンルへの転用も可能",
-      "url": "https://rakkoma.com/project/detail/23591",
-      "publishedAt": "2026-11-17",
-      "price": 650000,
-      "monthlySales": null,
-      "monthlyProfit": null,
-      "pv": null,
-      "followers": 94897,
-      "kind": "account",
-      "category": "SNS・アカウント",
-      "tags": [
-        "本人確認"
-      ],
-      "summary": "忙しい女性や子育て世代向けに、簡単料理・レシピを発信するInstagramリポストアカウント。国内フォロワーが約96％を占め、35～54歳の女性が中心です。直近の投稿は1～3万回程度の再生実績があり、転載許可取得後の投稿作業は1本約10分。外注費や有料ツールの固定費はありません。現在は収益がありませんが、過去にPR案件での収益化実績があり、投稿頻度の改善やストーリーズの活用、アフィリエイト導入などに展開余地があります。なお、過去の違反により2027年4月15日までライブ配信機能が利用できません。",
-      "saleReason": "運営リソース不足/閉鎖",
-      "firstSeenAt": "2026-12-21",
-      "lastSeenAt": "2026-12-21",
-      "priceHistory": [
-        {
-          "date": "2026-12-21",
-          "price": 650000
         }
       ]
     },
@@ -436,34 +2061,6 @@
       ]
     },
     {
-      "id": 23539,
-      "title": "【収益化済・登録者7万人以上】最高月収300万円｜ドラレコ系ショート動画YouTubeチャンネル",
-      "url": "https://rakkoma.com/project/detail/23539",
-      "publishedAt": "2026-11-10",
-      "price": 41000000,
-      "monthlySales": 751867,
-      "monthlyProfit": 751867,
-      "pv": null,
-      "followers": 74000,
-      "kind": "account",
-      "category": "YouTube",
-      "tags": [
-        "収益化審査通過",
-        "売上横ばい",
-        "本人確認"
-      ],
-      "summary": "ドラレコ映像を中心に発信する非属人型YouTubeチャンネルです。累計視聴回数は約5億回以上、累計推定収益は約2,000万円で、公開中のショート動画は900本以上。スマホで動画・画像編集から投稿まで約1時間で完結でき、現在も広告収益が発生しています。なお、著作権ストライクが現在2件あり、うち1件は2026年11月27日に解除予定です。また、ガイドライン違反の警告があります。",
-      "saleReason": "別事業に注力するため",
-      "firstSeenAt": "2026-12-21",
-      "lastSeenAt": "2026-12-21",
-      "priceHistory": [
-        {
-          "date": "2026-12-21",
-          "price": 41000000
-        }
-      ]
-    },
-    {
       "id": 23386,
       "title": "【外注で運用可】フォロワー1.8万人！介護士向けInstagramアカウント",
       "url": "https://rakkoma.com/project/detail/23386",
@@ -487,35 +2084,6 @@
         {
           "date": "2026-12-21",
           "price": 1500000
-        }
-      ]
-    },
-    {
-      "id": 22327,
-      "title": "【登録者数6万人以上】脳トレのYouTubeチャンネルと関連するサイト",
-      "url": "https://rakkoma.com/project/detail/22327",
-      "publishedAt": "2026-07-06",
-      "price": 8900000,
-      "monthlySales": 133867,
-      "monthlyProfit": 130867,
-      "pv": null,
-      "followers": 63000,
-      "kind": "account",
-      "category": "YouTube",
-      "tags": [
-        "購入後のサポートあり",
-        "収益化審査通過",
-        "売上横ばい",
-        "本人確認"
-      ],
-      "summary": "脳トレ・認知機能トレーニングをテーマに、間違い探しを中心としたYouTubeチャンネルとプリント教材Webサイトの運営事業。既存動画の構成を活用し、問題作成・素材制作・編集・音声収録の型を引き継げます。高齢者向けサービスや介護・デイサービスとの連携にも活用可能で、AIツール導入による制作効率化の余地があります。",
-      "saleReason": "別事業に注力するため",
-      "firstSeenAt": "2026-12-21",
-      "lastSeenAt": "2026-12-21",
-      "priceHistory": [
-        {
-          "date": "2026-12-21",
-          "price": 8900000
         }
       ]
     },
@@ -1000,39 +2568,6 @@
       ]
     },
     {
-      "id": 23979,
-      "title": "切り抜き：登録者5.5万人・年間収益258万円｜音楽・ゲーム収益化済みYouTube2ch",
-      "url": "https://rakkoma.com/project/detail/23979",
-      "publishedAt": "2026-12-17",
-      "price": 4750000,
-      "monthlySales": 83930,
-      "monthlyProfit": 83930,
-      "pv": null,
-      "followers": 55466,
-      "kind": "account",
-      "category": "YouTube",
-      "tags": [
-        "購入後のサポートあり",
-        "収益化審査通過",
-        "売上下落",
-        "本人確認"
-      ],
-      "summary": "音楽系Shortsとゲーム攻略・解説の横長動画を扱うYouTubeチャンネル2本の譲渡案件。顔出し・肉声を使わず、属人性のない運営が特徴です。両チャンネルともYouTubeショッピング アフィリエイトプログラムの審査に通過済み。公開済み動画に加え、AI自動化システムや制作手順、外注の段取りも引き継ぎ、譲渡後1か月のチャットサポートが付属します。投稿ペースを増やす余地があり、既存の動画事業への追加にも適しています。",
-      "saleReason": "別事業に注力するため",
-      "firstSeenAt": "2026-12-17",
-      "lastSeenAt": "2026-12-21",
-      "priceHistory": [
-        {
-          "date": "2026-12-17",
-          "price": 5000000
-        },
-        {
-          "date": "2026-12-19",
-          "price": 4750000
-        }
-      ]
-    },
-    {
       "id": 23965,
       "title": "【風景×地域紹介】観光紹介系アカウント譲渡（非属人）｜1.3万フォロワー",
       "url": "https://rakkoma.com/project/detail/23965",
@@ -1308,47 +2843,6 @@
         {
           "date": "2026-12-21",
           "price": 640000
-        }
-      ]
-    },
-    {
-      "id": 23872,
-      "title": "【リアルタイム譲渡対応・移行作業不要】人力執筆1,016記事｜長期更新なしでも月間1.1万PV・アクセス回復中のエンタメブログ",
-      "url": "https://rakkoma.com/project/detail/23872",
-      "publishedAt": "2026-12-10",
-      "price": 280000,
-      "monthlySales": 3568,
-      "monthlyProfit": 3138,
-      "pv": 11860,
-      "followers": null,
-      "kind": "site",
-      "category": "Webサイト",
-      "tags": [
-        "購入後のサポートあり",
-        "アクセス上昇",
-        "売上急上昇",
-        "SC連携",
-        "GA連携",
-        "サイト移行代行可能",
-        "本人確認",
-        "カード決済対応"
-      ],
-      "summary": "YouTuber・インフルエンサーの人物情報や芸能、花火大会・お祭りなどを扱うWordPressメディア。プロフィール・経歴など継続的な検索需要が見込める記事を蓄積し、AdSense・adstirで収益化しています。下書き417記事の再活用や既存記事のリライト、内部リンクの整備、SNSによる集客経路の拡大など、既存コンテンツを生かした運営施策を検討できます。",
-      "saleReason": "運営リソース不足/別事業に注力するため",
-      "firstSeenAt": "2026-12-10",
-      "lastSeenAt": "2026-12-21",
-      "priceHistory": [
-        {
-          "date": "2026-12-10",
-          "price": 450000
-        },
-        {
-          "date": "2026-12-11",
-          "price": 360000
-        },
-        {
-          "date": "2026-12-19",
-          "price": 280000
         }
       ]
     },
@@ -1635,51 +3129,6 @@
       ]
     },
     {
-      "id": 23818,
-      "title": "【シニア向けスマホ解説｜登録者2.4万人・最高103万回再生】企画〜投稿予約までの自動化プログラム付き・顔出し肉声なしYouTubeチャンネル",
-      "url": "https://rakkoma.com/project/detail/23818",
-      "publishedAt": "2026-12-07",
-      "price": 900000,
-      "monthlySales": 6985,
-      "monthlyProfit": 5985,
-      "pv": null,
-      "followers": 23000,
-      "kind": "account",
-      "category": "YouTube",
-      "tags": [
-        "購入後のサポートあり",
-        "収益化審査通過",
-        "売上急上昇",
-        "本人確認"
-      ],
-      "summary": "シニア層にスマホの使い方や詐欺対策、銀行・決済サービスの制度変更を解説するYouTubeチャンネル。音声合成と操作画面・イラストで動画を構成し、台本ルールや過去動画の分析結果を含む運営マニュアルも譲渡対象です。制作プログラムは視聴維持率・クリック率の分析にも対応し、次の企画に反映できます。譲渡後1か月間は、制作環境の導入から最初の1本の公開予約までチャットでサポート。希望に応じて公式LINEも追加費用なしで引き継げます。",
-      "saleReason": "別事業に注力するため",
-      "firstSeenAt": "2026-12-07",
-      "lastSeenAt": "2026-12-21",
-      "priceHistory": [
-        {
-          "date": "2026-12-07",
-          "price": 1849000
-        },
-        {
-          "date": "2026-12-08",
-          "price": 1599000
-        },
-        {
-          "date": "2026-12-09",
-          "price": 1349000
-        },
-        {
-          "date": "2026-12-10",
-          "price": 1099000
-        },
-        {
-          "date": "2026-12-14",
-          "price": 900000
-        }
-      ]
-    },
-    {
       "id": 23809,
       "title": "【11月の収益90万円越え！】チャンネル登録者3万人！ゲーム・トレンド反応集チャンネル！/顔出し・声出し不要／外注化可能",
       "url": "https://rakkoma.com/project/detail/23809",
@@ -1858,46 +3307,6 @@
       ]
     },
     {
-      "id": 23651,
-      "title": "【海外＆国内クラウドファンディングでの先行販売実績あり】スニーカー輸入EC クラファン成立・LINE友だち798人・在庫／仕入先（代理店契約）引継ぎ可",
-      "url": "https://rakkoma.com/project/detail/23651",
-      "publishedAt": "2026-11-24",
-      "price": 200000,
-      "monthlySales": 0,
-      "monthlyProfit": -16587,
-      "pv": 819,
-      "followers": null,
-      "kind": "site",
-      "category": "EC・物販",
-      "tags": [
-        "購入後のサポートあり",
-        "本人確認",
-        "カード決済対応"
-      ],
-      "summary": "海外メーカー製の3Dプリントスニーカーを扱う輸入EC事業。布や接着剤を使わない一体成型と、格子構造による通気性・軽さが特徴の商品をShopifyで販売しています。男女兼用23〜31cm・3色を展開し、ルームシューズやサンダルも登録済みです。輸入後は物流倉庫から発送する運営体制で、広告素材・配信データも引継ぎ対象。メーカー対応や輸入・通関、広告設定などの引継ぎサポートがあり、広告運用の改善や関連商品の訴求による拡販余地があります。",
-      "saleReason": "別事業に注力するため",
-      "firstSeenAt": "2026-11-24",
-      "lastSeenAt": "2026-12-21",
-      "priceHistory": [
-        {
-          "date": "2026-11-24",
-          "price": 500000
-        },
-        {
-          "date": "2026-12-02",
-          "price": 400000
-        },
-        {
-          "date": "2026-12-08",
-          "price": 300000
-        },
-        {
-          "date": "2026-12-21",
-          "price": 200000
-        }
-      ]
-    },
-    {
       "id": 23270,
       "title": "【Instagram合計3.2万人・LINE約5,000人】運営7年超の無在庫レディースアパレルEC事業｜BASE・メルマガ・仕入先一式",
       "url": "https://rakkoma.com/project/detail/23270",
@@ -1996,42 +3405,6 @@
       ]
     },
     {
-      "id": 21595,
-      "title": "【毎月5万円前後の収益】記事数600以上のVTuber特化サイト！アップデート被弾なし/完全新規ドメインホワイトハック運用",
-      "url": "https://rakkoma.com/project/detail/21595",
-      "publishedAt": "2026-04-16",
-      "price": 760000,
-      "monthlySales": 30750,
-      "monthlyProfit": 30750,
-      "pv": 91588,
-      "followers": null,
-      "kind": "site",
-      "category": "Webサイト",
-      "tags": [
-        "購入後のサポートあり",
-        "アクセス横ばい",
-        "売上横ばい",
-        "SC連携",
-        "GA連携",
-        "サイト移行代行無料",
-        "本人確認"
-      ],
-      "summary": "VTuberに関する情報を扱う特化型Webメディア。長期的なアクセスが見込める記事で構成され、特定の記事にPVが偏りにくい点が特徴です。AIを使用せず制作したオリジナルコンテンツを掲載し、WordPressテーマ「JIN」とエックスサーバーで運営しています。記事構成がテンプレート化されているため、外注ライターによる運用も可能。希望者には譲渡後1か月間のチャットサポートや広告会社の紹介にも対応します。",
-      "saleReason": "別事業に注力するため",
-      "firstSeenAt": "2026-11-24",
-      "lastSeenAt": "2026-12-21",
-      "priceHistory": [
-        {
-          "date": "2026-11-24",
-          "price": 960000
-        },
-        {
-          "date": "2026-12-13",
-          "price": 760000
-        }
-      ]
-    },
-    {
       "id": 23984,
       "title": "訳あり：【累計収益27万・最高月収5万・金額交渉可】顔出しなし・登録者1.26万人のプロ野球解説YouTube｜3/15以降再申請可",
       "url": "https://rakkoma.com/project/detail/23984",
@@ -2055,35 +3428,6 @@
         {
           "date": "2026-12-18",
           "price": 400000
-        }
-      ]
-    },
-    {
-      "id": 23983,
-      "title": "【950記事以上・運営歴2年】ピラティス特化サイト｜SEO上位記事多数・収益拡大の余地あり",
-      "url": "https://rakkoma.com/project/detail/23983",
-      "publishedAt": "2026-12-18",
-      "price": 1280000,
-      "monthlySales": 44717,
-      "monthlyProfit": 43727,
-      "pv": 8000,
-      "followers": null,
-      "kind": "site",
-      "category": "Webサイト",
-      "tags": [
-        "購入後のサポートあり",
-        "売上上昇",
-        "サイト移行代行可能",
-        "本人確認"
-      ],
-      "summary": "ピラティススタジオの地域別ランキングや店舗別の口コミ・評判を掲載するアフィリエイトサイト。取り扱うサービスの店舗を約9割網羅しており、新店舗の記事追加と既存情報の更新が主な運営業務です。一部スタジオとの相互リンクによる被リンク資産も保有。既存記事のリライトや広告導線の改善、新規サービス・未開拓地域の記事追加による収益拡大を目指せます。",
-      "saleReason": "別事業に注力するため",
-      "firstSeenAt": "2026-12-18",
-      "lastSeenAt": "2026-12-20",
-      "priceHistory": [
-        {
-          "date": "2026-12-18",
-          "price": 1280000
         }
       ]
     },
@@ -2726,41 +4070,6 @@
         {
           "date": "2026-12-18",
           "price": 90000
-        }
-      ]
-    },
-    {
-      "id": 23413,
-      "title": "【個人運営でも累計売上35万円超】法人様におすすめ！「税」に親和性の高いドメイン（高案件と融和性あり）",
-      "url": "https://rakkoma.com/project/detail/23413",
-      "publishedAt": "2026-10-28",
-      "price": 190000,
-      "monthlySales": 0,
-      "monthlyProfit": 0,
-      "pv": 82,
-      "followers": null,
-      "kind": "site",
-      "category": "Webサイト",
-      "tags": [
-        "アクセス横ばい",
-        "SC連携",
-        "GA連携",
-        "サイト移行代行無料",
-        "本人確認",
-        "カード決済対応"
-      ],
-      "summary": "税理士紹介・税金分野に特化したWebメディア。税理士事務所勤務10年と税理士への依頼15年の両視点を生かした13記事を掲載し、年間を通じて需要がある法人の決算・申告案件を中心に扱っています。現在は検索順位の下落によりPVがほとんどない状況ですが、専門家監修の追加などによる改善や、税理士事務所への直接送客、転職・経理代行分野への展開が考えられます。",
-      "saleReason": "別事業に注力するため",
-      "firstSeenAt": "2026-12-03",
-      "lastSeenAt": "2026-12-20",
-      "priceHistory": [
-        {
-          "date": "2026-12-03",
-          "price": 240000
-        },
-        {
-          "date": "2026-12-18",
-          "price": 190000
         }
       ]
     },
@@ -4071,34 +5380,6 @@
       ]
     },
     {
-      "id": 23927,
-      "title": "【子育て・家事支援】撮るだけで子ども服を自動切り抜き＆サイズ・お下がり管理できるiOSアプリ｜サーバー費0円",
-      "url": "https://rakkoma.com/project/detail/23927",
-      "publishedAt": "2026-12-15",
-      "price": 200000,
-      "monthlySales": null,
-      "monthlyProfit": null,
-      "pv": null,
-      "followers": null,
-      "kind": "other",
-      "category": "アプリ",
-      "tags": [
-        "購入後のサポートあり",
-        "本人確認",
-        "カード決済対応"
-      ],
-      "summary": "子ども服の整理と買い足しを支援するiOSアプリ事業。写真やデータは端末内のみで管理する設計です。保育園・幼稚園用ストックの充足確認に加え、サイズアウトした服を着用時期やメモとともに残せる「思い出ボックス」を搭載。無料版の広告と買い切り500円のPro版による収益化設計があります。現状の収益はごく小規模で、集客施策は未実施、配信は日本のみです。ソース一式やビルド・更新手順を引き継ぎ、譲渡後2週間の質問対応も含まれます。",
-      "saleReason": "別事業に注力するため",
-      "firstSeenAt": "2026-12-16",
-      "lastSeenAt": "2026-12-17",
-      "priceHistory": [
-        {
-          "date": "2026-12-16",
-          "price": 200000
-        }
-      ]
-    },
-    {
       "id": 23474,
       "title": "京都、滋賀を中心に書いているブログです、グルメや観光が多いです。",
       "url": "https://rakkoma.com/project/detail/23474",
@@ -4265,33 +5546,6 @@
         {
           "date": "2026-12-16",
           "price": 980000
-        }
-      ]
-    },
-    {
-      "id": 22295,
-      "title": "農家同士のスキルシェアLINEミニアプリ農家登録数200人以上",
-      "url": "https://rakkoma.com/project/detail/22295",
-      "publishedAt": "2026-07-03",
-      "price": 4250000,
-      "monthlySales": 0,
-      "monthlyProfit": 0,
-      "pv": 0,
-      "followers": null,
-      "kind": "site",
-      "category": "アプリ",
-      "tags": [
-        "全て外注運営（引継ぎ可能）",
-        "本人確認"
-      ],
-      "summary": "農業の栽培技術や経営課題に関する、経験豊富な農家・専門家へ相談できるプラットフォーム。作物や相談内容に応じたアドバイザー検索・募集、チャットや写真による相談に対応し、栽培から病害虫対策、販路開拓、資金調達まで幅広く扱います。登録・相談は無料で、満足時のみ任意のおひねりを支払う仕組みです。",
-      "saleReason": "別事業に注力するため/閉鎖",
-      "firstSeenAt": "2026-12-16",
-      "lastSeenAt": "2026-12-17",
-      "priceHistory": [
-        {
-          "date": "2026-12-16",
-          "price": 4250000
         }
       ]
     },
@@ -4505,62 +5759,6 @@
       ]
     },
     {
-      "id": 23928,
-      "title": "【写真整理】カメラロールを左右スワイプで仕分けして空き容量を増やすiOSアプリ｜サーバー費0円",
-      "url": "https://rakkoma.com/project/detail/23928",
-      "publishedAt": "2026-12-15",
-      "price": 200000,
-      "monthlySales": null,
-      "monthlyProfit": null,
-      "pv": null,
-      "followers": null,
-      "kind": "other",
-      "category": "アプリ",
-      "tags": [
-        "購入後のサポートあり",
-        "本人確認",
-        "カード決済対応"
-      ],
-      "summary": "写真・動画の整理を支援するiOSアプリ。スクリーンショット・容量の大きい動画・月別などから整理対象を選べ、操作の取り消しや節約容量・整理履歴の確認にも対応しています。広告と買い切り500円のPro課金を導入。現状の収益はごく小規模で、集客施策は未実施、配信は日本のみです。ソースコードに加え、ビルド・更新、広告IDの差し替え、課金引き継ぎの手順を共有し、譲渡後2週間の質問対応が付属します。",
-      "saleReason": "別事業に注力するため",
-      "firstSeenAt": "2026-12-16",
-      "lastSeenAt": "2026-12-16",
-      "priceHistory": [
-        {
-          "date": "2026-12-16",
-          "price": 200000
-        }
-      ]
-    },
-    {
-      "id": 23926,
-      "title": "【ムダ毛ケア管理】部位ごとの次回ケア日を通知で知らせる脱毛リマインダーiOSアプリ｜サーバー費0円",
-      "url": "https://rakkoma.com/project/detail/23926",
-      "publishedAt": "2026-12-15",
-      "price": 200000,
-      "monthlySales": null,
-      "monthlyProfit": null,
-      "pv": null,
-      "followers": null,
-      "kind": "other",
-      "category": "アプリ",
-      "tags": [
-        "購入後のサポートあり",
-        "本人確認",
-        "カード決済対応"
-      ],
-      "summary": "ムダ毛ケアの実施記録と次回予定を管理するiOSアプリ事業。家庭用光美容器から医療レーザー、サロン、シェービングまで複数のケア方法をまとめて管理でき、照射レベルや肌の状態も記録可能です。Proでは複数部位の一括記録、カートリッジの残ショット数、コースの残り回数・有効期限の管理にも対応。集客未実施の公開初期案件で、現時点の収益はごく小さい段階です。ソースコードやビルド・更新手順の引き継ぎに加え、譲渡後2週間の質問対応が含まれます。",
-      "saleReason": "別事業に注力するため",
-      "firstSeenAt": "2026-12-16",
-      "lastSeenAt": "2026-12-16",
-      "priceHistory": [
-        {
-          "date": "2026-12-16",
-          "price": 200000
-        }
-      ]
-    },
-    {
       "id": 23901,
       "title": "【2チャンネルセット】登録者605名・感動ストーリー系＋仏教・人生哲学系YouTubeチャンネル",
       "url": "https://rakkoma.com/project/detail/23901",
@@ -4758,34 +5956,6 @@
         {
           "date": "2026-12-14",
           "price": 12000000
-        }
-      ]
-    },
-    {
-      "id": 23929,
-      "title": "【スニーカー管理】コレクションの棚・着用ログ・1回あたりコストを記録するiOSアプリ｜サーバー費0円",
-      "url": "https://rakkoma.com/project/detail/23929",
-      "publishedAt": "2026-12-14",
-      "price": 180000,
-      "monthlySales": null,
-      "monthlyProfit": null,
-      "pv": null,
-      "followers": null,
-      "kind": "other",
-      "category": "アプリ",
-      "tags": [
-        "購入後のサポートあり",
-        "本人確認",
-        "カード決済対応"
-      ],
-      "summary": "スニーカーの収集・着用記録を管理するiOSアプリの事業譲渡案件です。iOS 17以上では端末内で写真の背景を自動切り抜きでき、ブランド・サイズ・状態別の絞り込みや、売却額付きのアーカイブ機能も備えています。無料版は広告付き・5足まで、買い切り500円のPro版では登録数が無制限になります。公開直後で収益はごく小さく、集客施策は未実施、配信は日本のみです。ソース一式とビルド・更新等の手順を引き継ぎ、譲渡後2週間の質問対応も受けられます。",
-      "saleReason": "別事業に注力するため",
-      "firstSeenAt": "2026-12-14",
-      "lastSeenAt": "2026-12-16",
-      "priceHistory": [
-        {
-          "date": "2026-12-14",
-          "price": 180000
         }
       ]
     },
@@ -5291,76 +6461,6 @@
       ]
     },
     {
-      "id": 23793,
-      "title": "【訳あり】【11月収益30万円・登録者5,600人】視聴者の83%が55歳以上・女性80%｜シニア向け朗読ドラマのYouTubeチャンネル（顔出し・肉声なし）",
-      "url": "https://rakkoma.com/project/detail/23793",
-      "publishedAt": "2026-12-03",
-      "price": 1330000,
-      "monthlySales": 302082,
-      "monthlyProfit": 271082,
-      "pv": null,
-      "followers": 5600,
-      "kind": "account",
-      "category": "YouTube",
-      "tags": [
-        "購入後のサポートあり",
-        "収益化審査通過",
-        "売上上昇",
-        "本人確認"
-      ],
-      "summary": "シニア世代に向け、嫁姑や熟年夫婦を題材とした創作朗読ドラマを配信するYouTubeチャンネル。直近28日で52.7万回再生、月間視聴者数7.6万人の実績があります。公開動画は110本で、2～3日に1本のペースで投稿。売主の制作環境では、制作から投稿まで1本約3時間が目安です。収益源は広告のみで、商品・サービス紹介やメンバーシップなどは未展開。譲渡後2週間の質問対応があります。なお、2026年に収益化停止が2回あり、いずれも再開済みですが、今後の収益化は保証されません。",
-      "saleReason": "運営リソース不足/別事業に注力するため",
-      "firstSeenAt": "2026-12-04",
-      "lastSeenAt": "2026-12-16",
-      "priceHistory": [
-        {
-          "date": "2026-12-04",
-          "price": 1580000
-        },
-        {
-          "date": "2026-12-16",
-          "price": 1330000
-        }
-      ]
-    },
-    {
-      "id": 23792,
-      "title": "【28日間で収益36万円・低コスト運営】非属人型プロ野球YouTube｜AI制作システム・運営マニュアル付き",
-      "url": "https://rakkoma.com/project/detail/23792",
-      "publishedAt": "2026-12-03",
-      "price": 3500000,
-      "monthlySales": 180000,
-      "monthlyProfit": 170000,
-      "pv": null,
-      "followers": 4000,
-      "kind": "account",
-      "category": "YouTube",
-      "tags": [
-        "購入後のサポートあり",
-        "収益化審査通過",
-        "売上急上昇",
-        "本人確認"
-      ],
-      "summary": "プロ野球の球団経営や球場、歴史、制度、データ分析を扱う長尺解説型YouTubeチャンネルです。速報に依存しないテーマを中心に、運営休止中も過去動画の再生が伸び、複数動画から広告収益が発生しています。特定球団に限定せず、12球団を横断した企画展開が可能です。主な運営業務は企画選定、AIへの制作指示、完成動画の確認・修正、投稿。未制作の企画ストックも譲渡予定で、譲渡後30日間は原則チャットで制作環境や運営方法の引き継ぎ支援を受けられます。",
-      "saleReason": "運営リソース不足",
-      "firstSeenAt": "2026-12-04",
-      "lastSeenAt": "2026-12-16",
-      "priceHistory": [
-        {
-          "date": "2026-12-04",
-          "price": 4400000
-        },
-        {
-          "date": "2026-12-07",
-          "price": 4150000
-        },
-        {
-          "date": "2026-12-14",
-          "price": 3500000
-        }
-      ]
-    },
-    {
       "id": 23770,
       "title": "【収益化済み・登録者6,272人】タクシー・トラック系YouTubeチャンネル",
       "url": "https://rakkoma.com/project/detail/23770",
@@ -5675,39 +6775,6 @@
         {
           "date": "2026-12-13",
           "price": 2430000
-        }
-      ]
-    },
-    {
-      "id": 23103,
-      "title": "【月7,000PV以上】外構・庭リフォーム特化SEOメディア｜造園・外構事業者の集客にも活用可能",
-      "url": "https://rakkoma.com/project/detail/23103",
-      "publishedAt": "2026-09-24",
-      "price": 298000,
-      "monthlySales": 0,
-      "monthlyProfit": -1000,
-      "pv": 7612,
-      "followers": null,
-      "kind": "site",
-      "category": "Webサイト",
-      "tags": [
-        "購入後のサポートあり",
-        "アクセス横ばい",
-        "売上横ばい",
-        "SC連携",
-        "GA連携",
-        "サイト移行代行無料",
-        "本人確認",
-        "カード決済対応"
-      ],
-      "summary": "外構・庭リフォーム・造園を扱うWordPressメディア事業。和モダン、日本庭園、庭木、竹垣、砂利、庭池といった専門性の高いテーマから、駐車場・コンクリート施工・外構工事まで幅広く掲載しています。アフィリエイトに加え、Google AdSenseやAmazon・楽天の商品紹介にも対応。既存コンテンツを活用しつつ、自社の相談・現地調査・見積もり導線へ転換する運用も可能です。",
-      "saleReason": "別事業に注力するため",
-      "firstSeenAt": "2026-12-13",
-      "lastSeenAt": "2026-12-14",
-      "priceHistory": [
-        {
-          "date": "2026-12-13",
-          "price": 298000
         }
       ]
     },
@@ -7425,62 +8492,6 @@
       ]
     },
     {
-      "id": 23866,
-      "title": "【子育て支援】3タップで子どもに時間を知らせるタイマー＆じかんわりアプリ",
-      "url": "https://rakkoma.com/project/detail/23866",
-      "publishedAt": "2026-12-10",
-      "price": 180000,
-      "monthlySales": 0,
-      "monthlyProfit": 0,
-      "pv": null,
-      "followers": null,
-      "kind": "other",
-      "category": "アプリ",
-      "tags": [
-        "購入後のサポートあり",
-        "本人確認",
-        "カード決済対応"
-      ],
-      "summary": "子どもの遊び時間の管理を支援する子育て向けiOSアプリ事業です。写真を使ったアラートや利用時間の集計・グラフ表示を備え、無料版の広告と300円の買い切り課金を導入しています。写真やプロフィールは端末内に保存され、アカウント登録なしで利用可能。React Native（Expo）＋TypeScriptで開発され、ソース一式・仕様メモ・テスト・ビルド設定も譲渡対象です。収益実績はまだごく小さく、集客施策は未実施のため、今後の認知拡大に取り組む余地があります。",
-      "saleReason": "別事業に注力するため",
-      "firstSeenAt": "2026-12-10",
-      "lastSeenAt": "2026-12-11",
-      "priceHistory": [
-        {
-          "date": "2026-12-10",
-          "price": 180000
-        }
-      ]
-    },
-    {
-      "id": 23865,
-      "title": "【世界100か所・配信中の公式ライブカメラ】地図から旅気分を味わう絶景アプリ｜維持費0円",
-      "url": "https://rakkoma.com/project/detail/23865",
-      "publishedAt": "2026-12-10",
-      "price": 180000,
-      "monthlySales": 0,
-      "monthlyProfit": 0,
-      "pv": null,
-      "followers": null,
-      "kind": "other",
-      "category": "アプリ",
-      "tags": [
-        "購入後のサポートあり",
-        "本人確認",
-        "カード決済対応"
-      ],
-      "summary": "世界各地のライブ映像を楽しめる旅行・レジャー向けアプリ事業。エリアや時間帯などの絞り込み検索、ランダム表示、お気に入り・訪問記録機能を備えています。アカウント登録やアプリ内課金は不要で、広告を搭載。スポットはデータファイルへの追記で追加でき、季節行事や新設カメラに合わせた拡充が可能です。公開間もなく収益実績はなく、集客施策も未実施のため、買収後の利用者獲得が今後の取り組みとなります。",
-      "saleReason": "別事業に注力するため",
-      "firstSeenAt": "2026-12-10",
-      "lastSeenAt": "2026-12-11",
-      "priceHistory": [
-        {
-          "date": "2026-12-10",
-          "price": 180000
-        }
-      ]
-    },
-    {
       "id": 23864,
       "title": "【大規模イベント向け】会場マップと施設情報をオフラインで確認できる非公式ガイドアプリ｜維持費0円",
       "url": "https://rakkoma.com/project/detail/23864",
@@ -7783,34 +8794,6 @@
       ]
     },
     {
-      "id": 23867,
-      "title": "【恋愛イベントから逆算】辛口キューピッドが背中を押す恋活カウントダウンアプリ",
-      "url": "https://rakkoma.com/project/detail/23867",
-      "publishedAt": "2026-12-09",
-      "price": 130000,
-      "monthlySales": null,
-      "monthlyProfit": null,
-      "pv": null,
-      "followers": null,
-      "kind": "other",
-      "category": "アプリ",
-      "tags": [
-        "購入後のサポートあり",
-        "本人確認",
-        "カード決済対応"
-      ],
-      "summary": "目標日に向けた恋活の実践を支援するアプリ事業です。利用者の進捗に応じた行動提案に加え、行動ログや達成率の可視化、SNS共有、目標達成後の卒業モードを備えています。300円の買い切り課金とAdMob広告を導入済みですが、収益化は初期段階です。React Native（Expo）＋TypeScript製で、ソース一式や文言データ、テスト、ビルド設定も譲渡対象。データ追加によるコンテンツ拡充や、未着手の集客施策に取り組む余地があります。",
-      "saleReason": "別事業に注力するため",
-      "firstSeenAt": "2026-12-09",
-      "lastSeenAt": "2026-12-10",
-      "priceHistory": [
-        {
-          "date": "2026-12-09",
-          "price": 130000
-        }
-      ]
-    },
-    {
       "id": 23851,
       "title": "【登録者4.2万人・累計780万回再生】恋愛・復縁BGMの占い系YouTube｜収益はまだ広告だけ。アフィリエイト・自社商材・メンバーシップはこれから・顔出しなし",
       "url": "https://rakkoma.com/project/detail/23851",
@@ -7953,38 +8936,6 @@
         {
           "date": "2026-12-09",
           "price": 90000
-        }
-      ]
-    },
-    {
-      "id": 23837,
-      "title": "【登録者2,020人超え！】海外の反応日本称賛系YouTubeチャンネルの譲渡【警告・違反なし】",
-      "url": "https://rakkoma.com/project/detail/23837",
-      "publishedAt": "2026-12-07",
-      "price": 310000,
-      "monthlySales": 79072,
-      "monthlyProfit": 79072,
-      "pv": null,
-      "followers": 2020,
-      "kind": "account",
-      "category": "YouTube",
-      "tags": [
-        "購入後のサポートあり",
-        "収益化審査通過",
-        "本人確認"
-      ],
-      "summary": "日本の技術・芸術などをテーマにした日本称賛系のYouTubeチャンネル。顔出し・声出し不要で、ChatGPTによる台本作成とVrewによる動画編集で運営しています。過去動画も再生されており、早期アクセス権を提供するメンバーシップには10人が加入。台本・動画制作マニュアルやサムネイルテンプレートの提供に加え、1ヶ月のチャットサポートも付属します。",
-      "saleReason": "別事業に注力するため",
-      "firstSeenAt": "2026-12-07",
-      "lastSeenAt": "2026-12-10",
-      "priceHistory": [
-        {
-          "date": "2026-12-07",
-          "price": 390000
-        },
-        {
-          "date": "2026-12-09",
-          "price": 310000
         }
       ]
     },
@@ -9572,46 +10523,6 @@
       ]
     },
     {
-      "id": 23646,
-      "title": "【10月発生売上19,320円】通信速度計測とスマホ料金プランの比較ができるスマホWEBメディア【WordPress運用】",
-      "url": "https://rakkoma.com/project/detail/23646",
-      "publishedAt": "2026-11-24",
-      "price": 980000,
-      "monthlySales": 0,
-      "monthlyProfit": 0,
-      "pv": 7630,
-      "followers": null,
-      "kind": "site",
-      "category": "Webサイト",
-      "tags": [
-        "購入後のサポートあり",
-        "アクセス急上昇",
-        "売上急上昇",
-        "SC連携",
-        "GA連携",
-        "サイト移行代行無料",
-        "本人確認"
-      ],
-      "summary": "格安SIM・携帯キャリアの比較や選び方を扱うWebメディアです。公開記事161本を備え、月間約5,000～7,000PVを獲得。料金や選び方など、ユーザーの判断材料となる情報を提供しています。基本的なWordPress操作で運営でき、既存記事のリライトや下書き記事の公開によるコンテンツ拡充も可能です。一部の広告案件はASP提携承認待ちで、承認後の収益化拡大を目指せます。",
-      "saleReason": "別事業に注力するため",
-      "firstSeenAt": "2026-11-24",
-      "lastSeenAt": "2026-12-07",
-      "priceHistory": [
-        {
-          "date": "2026-11-24",
-          "price": 1800000
-        },
-        {
-          "date": "2026-11-27",
-          "price": 1550000
-        },
-        {
-          "date": "2026-12-05",
-          "price": 980000
-        }
-      ]
-    },
-    {
       "id": 23633,
       "title": "【DP19.7獲得実績あり】宅建士が運営！収入不安・審査対策に特化した賃貸メディア",
       "url": "https://rakkoma.com/project/detail/23633",
@@ -10411,42 +11322,6 @@
         {
           "date": "2026-11-29",
           "price": 1250000
-        }
-      ]
-    },
-    {
-      "id": 23571,
-      "title": "【収益化済・登録者1,500人】大人女優紹介チャンネル｜非属人運営・運営マニュアル譲渡",
-      "url": "https://rakkoma.com/project/detail/23571",
-      "publishedAt": "2026-11-13",
-      "price": 100000,
-      "monthlySales": 1487,
-      "monthlyProfit": 1487,
-      "pv": null,
-      "followers": 1518,
-      "kind": "account",
-      "category": "SNS・アカウント",
-      "tags": [
-        "収益化審査通過",
-        "本人確認",
-        "カード決済対応"
-      ],
-      "summary": "過去に活躍した大人女優の紹介・解説を行うYouTubeチャンネル。6〜8分前後の横型動画が中心で、視聴者は主に40〜60代以上の男性です。YouTubeからXへ誘導する収益導線を活用してきました。無料ツールを使ったシンプルな制作工程で、運営コストを抑えやすい点が特徴です。ショート動画への展開余地もあります。現在は約2か月更新を停止しており、再開後の再生数は未確定です。また、一部動画には広告制限があります。",
-      "saleReason": "別事業に注力するため",
-      "firstSeenAt": "2026-11-24",
-      "lastSeenAt": "2026-12-06",
-      "priceHistory": [
-        {
-          "date": "2026-11-24",
-          "price": 190000
-        },
-        {
-          "date": "2026-11-26",
-          "price": 150000
-        },
-        {
-          "date": "2026-12-04",
-          "price": 100000
         }
       ]
     },
